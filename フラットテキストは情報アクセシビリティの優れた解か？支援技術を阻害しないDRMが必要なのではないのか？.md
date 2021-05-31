@@ -27,8 +27,7 @@
 
 時代遅れのフラットテキストに投資するより、こちらのほうが遥かに将来性のある解だと私は信じる。
 
-参考資料
-[LCP: アクセシビリティと両立する著作権保護DRM](https://www.slideshare.net/MURATAMakoto/lcp-drm-85758396)
-[ISO/IEC TS 23078-2:2020
-Information technology — Specification of DRM technology for digital publications — Part 2: User key-based protection](https://www.iso.org/standard/79485.html)
+### 参考資料
+* [LCP: アクセシビリティと両立する著作権保護DRM](https://www.slideshare.net/MURATAMakoto/lcp-drm-85758396)
+* [ISO/IEC TS 23078-2:2020 Information technology — Specification of DRM technology for digital publications — Part 2: User key-based protection](https://www.iso.org/standard/79485.html)
 
