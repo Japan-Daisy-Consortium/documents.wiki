@@ -30,6 +30,10 @@
 日本国内ではどうすればよいのだろうか？ISO/IEC TS 23078-2:2020をDRMとして用いた電子書店が一つ出現すればよい。そうすれば、商用電子書籍についてDRMに阻害されることなく支援技術を利用することができる。
 
 
+## おわりに
+
+フラットテキストは最適解ではないと主張しているだけであって現実解の一つであることは否定しない。EPUB化されていない電子書籍について、最低限のアクセシビリティのためにフラットテキストを用いることは十分にありうる。EPUBがアクセシブルでない場合（たとえば、すべての文字が画像になっているEPUBや、目次での出現順が本文と違うEPUB）についてもフラットテキストは有力な手段となる。
+
 ### 参考資料
 * [LCP: アクセシビリティと両立する著作権保護DRM](https://www.slideshare.net/MURATAMakoto/lcp-drm-85758396)
 * [ISO/IEC TS 23078-2:2020 Information technology — Specification of DRM technology for digital publications — Part 2: User key-based protection](https://www.iso.org/standard/79485.html)
