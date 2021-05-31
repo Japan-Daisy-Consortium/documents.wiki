@@ -33,4 +33,4 @@
 ### 参考資料
 * [LCP: アクセシビリティと両立する著作権保護DRM](https://www.slideshare.net/MURATAMakoto/lcp-drm-85758396)
 * [ISO/IEC TS 23078-2:2020 Information technology — Specification of DRM technology for digital publications — Part 2: User key-based protection](https://www.iso.org/standard/79485.html)
-
+* [アクセシビリティを考慮した電子出版サービスの実現　(総務省　平成22年度新ＩＣＴ利活用サービス創出支援事業)](https://aebs.or.jp/itc/itc01.html)
