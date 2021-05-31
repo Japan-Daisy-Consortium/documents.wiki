@@ -39,3 +39,4 @@
 * [ISO/IEC TS 23078-2:2020 Information technology — Specification of DRM technology for digital publications — Part 2: User key-based protection](https://www.iso.org/standard/79485.html)
 * [An EPUB DRM based on LCP to become an international standard](https://www.edrlab.org/2018/09/11/an-epub-drm-lcp-to-become-an-iso-standard/)
 * [アクセシビリティを考慮した電子出版サービスの実現　(総務省　平成22年度新ＩＣＴ利活用サービス創出支援事業)](https://aebs.or.jp/itc/itc01.html)
+* [What is Readium LCP ?](https://www.edrlab.org/readium-lcp/)
