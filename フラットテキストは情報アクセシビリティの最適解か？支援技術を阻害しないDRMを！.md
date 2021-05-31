@@ -41,3 +41,5 @@
 * [アクセシビリティを考慮した電子出版サービスの実現　(総務省　平成22年度新ＩＣＴ利活用サービス創出支援事業)](https://aebs.or.jp/itc/itc01.html)
 * [What is Readium LCP ?](https://www.edrlab.org/readium-lcp/)
 * [文書フォーマットの国際化とオープン化](https://moji.or.jp/seminar/blog/docformat/)
+* [Wikipediaの記事「村田真」](https://ja.wikipedia.org/wiki/%E6%9D%91%E7%94%B0%E7%9C%9F)
+* [Google scholarによる村田の論文リストと引用回数](https://scholar.google.com/citations?user=pBpKoG0AAAAJ&hl=ja)
