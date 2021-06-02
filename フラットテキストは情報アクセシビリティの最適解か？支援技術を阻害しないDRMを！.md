@@ -5,7 +5,7 @@
 
 ## はじめに
 
-最近、フラットテキストが情報アクセシビリティの優れた解であるという議論をよく見る。文書処理に30年以上関わってきた私からすれば、フラットテキストが最適解であるという意見には承服しかねる。現実解の一つであることは認めるが、アクセシビリティ技術の発展方向からは外れていると思う。この文書では、その理由を説明する。
+最近、フラットテキストが情報アクセシビリティの優れた解であるという議論をよく見る。文書処理に30年以上関わってきた私[1,2,3]からすれば、フラットテキストが最適解であるという意見には承服しかねる。現実解の一つであることは認めるが、アクセシビリティ技術の発展方向からは外れていると思う。この文書では、その理由を説明する。
 
 ## 文書構造
 
@@ -35,11 +35,11 @@
 フラットテキストは最適解ではないと主張しているだけであって現実解の一つであることは否定しない。EPUB化されていない電子書籍について、最低限のアクセシビリティのためにフラットテキストを用いることは十分にありうる。EPUBがアクセシブルでない場合（たとえば、すべての文字が画像になっているEPUBや、目次での出現順が本文と違うEPUB）についてもフラットテキストは有力な手段となる。
 
 ### 参考資料
-* [文書フォーマットの国際化とオープン化](https://moji.or.jp/seminar/blog/docformat/)
-* [Wikipediaの記事「村田真」](https://ja.wikipedia.org/wiki/%E6%9D%91%E7%94%B0%E7%9C%9F)
-* [Google scholarによる村田の論文リストと引用回数](https://scholar.google.com/citations?user=pBpKoG0AAAAJ&hl=ja)
-* [LCP: アクセシビリティと両立する著作権保護DRM](https://www.slideshare.net/MURATAMakoto/lcp-drm-85758396)
-* [アクセシビリティを考慮した電子出版サービスの実現　(総務省　平成22年度新ＩＣＴ利活用サービス創出支援事業)](https://aebs.or.jp/itc/itc01.html)
-* [ISO/IEC TS 23078-2:2020 Information technology — Specification of DRM technology for digital publications — Part 2: User key-based protection](https://www.iso.org/standard/79485.html)
-* [An EPUB DRM based on LCP to become an international standard](https://www.edrlab.org/2018/09/11/an-epub-drm-lcp-to-become-an-iso-standard/)
-* [What is Readium LCP ?](https://www.edrlab.org/readium-lcp/)
+1.  [文書フォーマットの国際化とオープン化](https://moji.or.jp/seminar/blog/docformat/)
+2. [Wikipediaの記事「村田真」](https://ja.wikipedia.org/wiki/%E6%9D%91%E7%94%B0%E7%9C%9F)
+3. [Google scholarによる村田の論文リストと引用回数](https://scholar.google.com/citations?user=pBpKoG0AAAAJ&hl=ja)
+4. [LCP: アクセシビリティと両立する著作権保護DRM](https://www.slideshare.net/MURATAMakoto/lcp-drm-85758396)
+5. [アクセシビリティを考慮した電子出版サービスの実現　(総務省　平成22年度新ＩＣＴ利活用サービス創出支援事業)](https://aebs.or.jp/itc/itc01.html)
+6. [ISO/IEC TS 23078-2:2020 Information technology — Specification of DRM technology for digital publications — Part 2: User key-based protection](https://www.iso.org/standard/79485.html)
+7. [An EPUB DRM based on LCP to become an international standard](https://www.edrlab.org/2018/09/11/an-epub-drm-lcp-to-become-an-iso-standard/)
+8. [What is Readium LCP ?](https://www.edrlab.org/readium-lcp/)
