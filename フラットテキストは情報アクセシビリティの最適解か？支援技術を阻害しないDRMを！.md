@@ -25,7 +25,7 @@
 
 確かに、デジタル著作権管理がかかっているフラットテキストを見ることはないし、商用の電子書籍でデジタル著作権管理がかかっていないものは数少ない。そのせいで、本来はフラットテキストの利点ではないもの（支援技術が自由に利用できること）がフラットテキストの利点だと思われているのではないか。
 
-となると進むべき方向が見えてくる。それは支援技術を阻害しないデジタル著作権管理である。平成22年度の総務省委託事業でそのようなデジタル著作権管理が検討されたが構想だけに終わった。しかし、今ならこの方向のISO/IEC技術仕様が存在する。ISO/IEC TS 23078-2:2020である。これはReadium LCPという仕様を追認したものであり、もともとヨーロッパの半官半民の組織であるEDRLabによって開発された。ヨーロッパでは、この仕様を用いることによって、DRMに阻害されることなくEPUB書籍に支援技術を適用している。
+となると進むべき方向が見えてくる。それは支援技術を阻害しないデジタル著作権管理である。平成22年度の総務省委託事業でそのようなデジタル著作権管理が検討されたが構想だけに終わった。しかし、今ならこの方向のISO/IEC技術仕様が存在する。ISO/IEC TS 23078-2:2020[[6]](#参考資料)である。これはReadium LCPという仕様を追認したものであり、もともとヨーロッパの半官半民の組織であるEDRLabによって開発された。ヨーロッパでは、この仕様を用いることによって、DRMに阻害されることなくEPUB書籍に支援技術を適用している。
 
 日本国内ではどうすればよいのだろうか？ISO/IEC TS 23078-2:2020をDRMとして用いた電子書店が一つ出現すればよい。そうすれば、商用電子書籍についてDRMに阻害されることなく支援技術を利用することができる。
 
@@ -43,3 +43,5 @@
 6. [ISO/IEC TS 23078-2:2020 Information technology — Specification of DRM technology for digital publications — Part 2: User key-based protection](https://www.iso.org/standard/79485.html)
 7. [An EPUB DRM based on LCP to become an international standard](https://www.edrlab.org/2018/09/11/an-epub-drm-lcp-to-become-an-iso-standard/)
 8. [What is Readium LCP ?](https://www.edrlab.org/readium-lcp/)
+9. [Readium Licensed Content Protection Specification 1.0の日本語抄訳](https://github.com/Advanced-Publishing-Laboratory/readium-lcp-specs/blob/japanese/Japanese/readium-lcp-draft.md)
+10. [Readium License Status Document Specification 1.0の日本語抄訳](https://github.com/Advanced-Publishing-Laboratory/readium-lcp-specs/blob/japanese/Japanese/readium-lsd-draft.md)
