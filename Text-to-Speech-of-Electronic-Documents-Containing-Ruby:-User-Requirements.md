@@ -6,7 +6,7 @@ This document summarizes the issues from the user's point of view when using tex
 
 1.1 Furigana
 
-The primary use of ruby is used to indicate how to read CJK ideographic characters (furigana).
+The primary use of ruby is to indicate how to read CJK ideographic characters (furigana).
 
 Nowadays, it is not common to attach ruby to all CJK ideographic characters (general ruby).  Ruby is attached to difficult  CJK ideographic characters only (para ruby). Ruby is rarely used in business documents. It is used in books, newspapers, textbooks, teaching materials, etc.
 
