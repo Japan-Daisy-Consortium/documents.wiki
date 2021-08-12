@@ -23,16 +23,15 @@ In the case of para ruby, ruby is often applied only on the first occurrence of 
 ## 2.2 Gikun
 
 Especially in Japan, ruby is also used for indicating something different from the reading of a CJK ideographic character.
-Such is called gikun.  Gikun tends to be used in light novels and comics.
+Such ruby is called Gikun.  Gikun tends to be used in light novels and comics.
 
 For example: 
 
-* <ruby><rb>生命</rb><rt>いのち</rt></ruby> (the typical reading of 生命 is SEIMEI rather than いのち (INOCHI))
+* <ruby><rb>生命</rb><rt>いのち</rt></ruby> (the typical reading of 生命 is SEIMEI rather than いのち (INOCHI), where both 生命 and いのち mean "Life")
 * <ruby><rb>背景</rb><rt>バック</rt></ruby> (the typical reading of 背景 is HAIKEI rather than バック ("back"), which is an English translation)
 * <ruby><rb>牛乳</rb><rt>ミルク</rt></ruby> (the typical reading of 牛乳 is GYUUNYUU rather than ミルク ("milk"), which is an English translation)
 
 Gikun is unlikely to be repeated.  Moreover, a different GIKUN may be added for subsequent occurrences of the same base characters.  For example, the next occurrence of 生命 may well be <ruby><rb>生命</rb><rt>ライフ</rt></ruby> where ライフ ("life") is an English translation.
-
 
 ## 2.3 Bizarre names of people and places
 
