@@ -18,6 +18,6 @@ Even for simple CJK ideographic characters, ruby may be added for some readers w
 
 Some simple CJK ideographic characters have more than one possible reading and thus require ruby for disambiguation.  This is common in names of people and places. For example, a person's name "山崎" may be read as "Yamazaki" or "Yamasaki". 
 
-In the case of paralubics, the rubi is often applied only on the first appearance, and not on the second and subsequent appearances. The reason for this is that the reader should be able to read the text without the ruby.
+In the case of para ruby, ruby is often applied only on the first occurrence of a CJK ideographic character, and not on the second and subsequent occurrences, probably because users should learn from the first occurrence.
 
 1.2 Yoshikun
