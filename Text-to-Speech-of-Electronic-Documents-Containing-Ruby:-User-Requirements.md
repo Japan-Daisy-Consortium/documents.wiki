@@ -60,13 +60,12 @@ In language books, ruby is sometimes used to indicate the reading of a foreign p
 
 ## 2.6 Double-sided Ruby
 
-Two ruby text chunks are assigned to a sequence of base characters.  In [an example in JLreq](https://www.w3.org/TR/jlreq/#fig2_3_12), 東南 is accompanied by たつみ and とうなん.  Here 東南 means "southeast" and とうなん (TOUNAN) is obviously a furigana.  Meanwhile, たつみ (Tatsumi) is a GIKUN for 東南, since 辰巳 (read as たつみ) means the same direction as 東南.
+Two ruby text chunks are assigned to a sequence of base characters.  In an [example in JLreq](https://www.w3.org/TR/jlreq/#fig2_3_12), 東南 is accompanied by たつみ and とうなん.  Here 東南 means "southeast", とうなん (TOUNAN) is a furigana, and たつみ (Tatsumi) is a GIKUN for 東南, since 辰巳 (read as たつみ) means the same direction as 東南.
 
+![東洋 has upper-side ruby オリエントand lower-side ruby とうよう](https://japan-daisy-consortium.github.io/documents/ja/ruby_req/rdr001.png)
 
-Rubi above and below the parent character "Toyo". The upper Ruby is "Orient". The lower part is "Toyo".
+Here とうよう is a furigana and オリエント is a Gikun.
 
-Here, "Toyo" is the furigana and "Orient" is the gikun.
+![織田信長 has upper-side ruby "1534〜82" and lower-side ruby おだのぶなが](https://japan-daisy-consortium.github.io/documents/ja/ruby_req/rdr002.png)
 
-The upper and lower rbi of the parent character "Oda Nobunaga". The upper part is "1534-82". The lower ruby is "Oda no Bunnaga.
-
-Here, "Oda Nobunaga" is the furigana, and "1534-82" is a note between lines.
+Here おだのぶなが is a furigana and "1534-82" is an interlinear note.
