@@ -1,7 +1,8 @@
 # 1. Introduction
 
-This document studies issues around the text-to-speech of HTML documents and EPUB publications containing ruby from the end user's point-of-view.
-Section 1 enumerates roles ruby plays in relation to base characters. Section 2 describes possible options of using base characters and/or ruby for text-to-speech, and discusses their advantages and disadvantages. Section 3 studies ruby markup issues around text-to-speech. Section 4 describes alternative mechanisms (SSML and PLS), Section 5 describes the use of ruby in Braille generation, and Section 6 describes ruby reading outside of EPUB and HTML.  A companion document studies implementation approaches.
+This document studies issues around the text-to-speech of HTML documents and EPUB publications containing ruby from the end user's point-of-view.  A companion document studies implementation approaches.
+
+Section 2 enumerates roles ruby plays in relation to base characters. Section 3 describes possible options of using base characters and/or ruby for text-to-speech, and discusses their advantages and disadvantages. Section 4 studies ruby markup issues around text-to-speech. Section 5 introduces alternative mechanisms (SSML and PLS), Section 6 describes the use of ruby in Braille generation, and Section 7 describes ruby reading outside of EPUB and HTML.  
 
 # 2.  Roles of Ruby
 
@@ -9,7 +10,7 @@ Section 1 enumerates roles ruby plays in relation to base characters. Section 2 
 
 The primary use of ruby is to indicate how to read CJK ideographic characters (furigana).
 
-Nowadays, it is not common to attach ruby to all CJK ideographic characters (general ruby).  Ruby is typically attached to difficult CJK ideographic characters only (para ruby).
+Nowadays, it is not common to attach ruby to all CJK ideographic characters ([general ruby](https://www.w3.org/TR/jlreq/#term.general-ruby)).  Ruby is typically attached to difficult CJK ideographic characters only ([para ruby](https://www.w3.org/TR/jlreq/#term.para-ruby)).
 
 Ruby is used in trade books, newspapers, textbooks, teaching materials, etc., but is rarely used in business documents.
 
