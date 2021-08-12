@@ -13,7 +13,7 @@ Nowadays, it is not common to attach ruby to all CJK ideographic characters (gen
 
 Ruby is used in trade books, newspapers, textbooks, teaching materials, etc., but is rarely used in business documents.
 
-Even for simple CJK ideographic characters, ruby may be added for some readers who have difficulties with CJK ideographic characters (in electronic documents, ruby can be rendered differently for different users). Such ruby is called furigana-added-for-enhanced-accessibility.
+Even for simple CJK ideographic characters, ruby may be added for some readers who have difficulties with CJK ideographic characters (in electronic documents, it is easy to make ruby visible or invisible based on user preferences). Such ruby is called furigana-added-for-enhanced-accessibility.
 
 Some simple CJK ideographic characters have more than one possible reading and thus require ruby for disambiguation.  This is common in names of people and places. For example, a person's name "山崎" may be read as "Yamazaki" or "Yamasaki". 
 
