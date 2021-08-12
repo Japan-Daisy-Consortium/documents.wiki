@@ -59,8 +59,7 @@ One could argue that HTML ruby elements should not be used for representing inte
 In language books, ruby is sometimes used to indicate the reading of a foreign phrase in hiragana or katakana. For example, a Chinese phrase "我去学校" may have「ウオ チュー シュエシャオ」as ruby.
 
 ## 2.6 Double-sided Ruby
-
-Two ruby text chunks are assigned to a sequence of base characters.  In an [example in JLreq](https://www.w3.org/TR/jlreq/#fig2_3_12), 東南 is accompanied by たつみ and とうなん.  Here 東南 means "southeast", とうなん (TOUNAN) is a furigana, and たつみ (Tatsumi) is a GIKUN for 東南, since 辰巳 (read as たつみ) means the same direction as 東南.
+A sequence of base characters may be accompanied by two ruby text chunks.  In an [example in JLreq](https://www.w3.org/TR/jlreq/#fig2_3_12), 東南 is accompanied by たつみ and とうなん.  Here 東南 means "southeast", とうなん (TOUNAN) is a furigana, and たつみ (Tatsumi) is a GIKUN for 東南, since 辰巳 (read as たつみ) means the same direction as 東南.
 
 ![東洋 has upper-side ruby オリエントand lower-side ruby とうよう](https://japan-daisy-consortium.github.io/documents/ja/ruby_req/rdr001.png)
 
