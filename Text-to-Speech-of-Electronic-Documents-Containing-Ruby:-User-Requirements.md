@@ -1,8 +1,8 @@
 # 1. Introduction
 
-This document studies issues around the text-to-speech of HTML documents and EPUB publications containing ruby from the end user's point-of-view.  A companion document studies implementation approaches.
+This document studies issues around the text-to-speech of HTML documents and EPUB publications containing ruby from the end user's point-of-view.  A companion document (at present in Japanese only) studies implementation approaches.
 
-Section 2 enumerates roles ruby plays in relation to base characters. Section 3 describes possible options of using base characters and/or ruby for text-to-speech, and discusses their advantages and disadvantages. Section 4 studies ruby markup issues around text-to-speech. Section 5 introduces alternative mechanisms (SSML and PLS), Section 6 describes the use of ruby in Braille generation, and Section 7 describes ruby reading outside of EPUB and HTML.  
+Section 2 enumerates roles ruby plays in relation to base characters. Section 3 describes possible options for using base characters and/or ruby for text-to-speech, and discusses their advantages and disadvantages. Section 4 studies ruby markup issues around text-to-speech. Section 5 introduces alternative mechanisms (SSML and PLS), Section 6 describes the use of ruby in Braille generation, and Section 7 describes ruby reading outside of EPUB and HTML.  
 
 # 2.  Roles of Ruby
 
@@ -20,4 +20,4 @@ Some simple CJK ideographic characters have more than one possible reading and t
 
 In the case of para ruby, ruby is often applied only on the first occurrence of a CJK ideographic character, and not on the second and subsequent occurrences, probably because users should learn from the first occurrence.
 
-1.2 Yoshikun
+## 2.2 Gikun
