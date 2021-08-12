@@ -53,3 +53,20 @@ Interlinear notes look similar to ruby.  A note from JLreq (just before [4.2.2](
 In the example shown in Figure 241, "Tokugawa Ieyasu" is accompanied by an interlinear note "1543-1616, the last shogun of the Edo shogunate". Other examples are: a modern kana phrase as an interlinear note for a historical kana phrase, a standard Japanese expression as an interlinear note for an expression in a dialect, a modern CJK ideographic character as an interlinear note for a traditional CJK ideographic character, an English text chunk as an interlinear note for a Japanese text chunk, and an official name as an interlinear note for an abbreviated name.
 
 One could argue that HTML ruby elements should not be used for representing interlinear notes (see [Kobayashi Sensei's mail](https://lists.w3.org/Archives/Public/public-i18n-japanese/2021AprJun/0051.html)). However, it is not difficult to imagine that ruby elements are actually used for representing interlinear notes.
+
+## 2.5 Ruby to indicate the reading of a foreign phrase in language books 
+
+In language books, ruby is sometimes used to indicate the reading of a foreign phrase in hiragana or katakana. For example, a Chinese phrase "我去学校" may have「ウオ チュー シュエシャオ」as ruby.
+
+## 2.6 Double-sided Ruby
+
+Two ruby text chunks are assigned to a sequence of base characters.  In [an example in JLreq](https://www.w3.org/TR/jlreq/#fig2_3_12), 東南 is accompanied by たつみ and とうなん.  Here 東南 means "southeast" and とうなん (TOUNAN) is obviously a furigana.  Meanwhile, たつみ (Tatsumi) is a GIKUN for 東南, since 辰巳 (read as たつみ) means the same direction as 東南.
+
+
+Rubi above and below the parent character "Toyo". The upper Ruby is "Orient". The lower part is "Toyo".
+
+Here, "Toyo" is the furigana and "Orient" is the gikun.
+
+The upper and lower rbi of the parent character "Oda Nobunaga". The upper part is "1534-82". The lower ruby is "Oda no Bunnaga.
+
+Here, "Oda Nobunaga" is the furigana, and "1534-82" is a note between lines.
