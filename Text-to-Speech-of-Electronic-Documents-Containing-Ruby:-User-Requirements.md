@@ -36,10 +36,10 @@ Gikun is unlikely to be repeated.  Moreover, a different GIKUN may be added for 
 
 ## 2.3 Bizarre names of people and places
 
-Bizarre names in Japan are written in CJK ideographic characters but read as something completely different from the typical reading of the CJK ideographic characters.  For example, <ruby><rb>男</rb><rt>あだむ</rt></ruby> (where 男 (usually read as OTOKO) means "man" and あだむ is "Adam" in Kana) is a bizarre name.
+Bizarre names of people in Japan are written in CJK ideographic characters but read as something completely different from the typical reading of the CJK ideographic characters.  For example, <ruby><rb>男</rb><rt>あだむ</rt></ruby> (where 男 (usually read as OTOKO) means "man" and あだむ is "Adam" in Kana) is a bizarre name.
 
-Character names in animation and novels are sometimes extremely difficult to read. Many of the character names in Demon Slayer (Kimetsu no Yaiba) fall into this category. For example, almost no one can read 不死川 玄弥 as "Shinazugawa Gennya" from the beginning.
+Character names in animation and novels are sometimes extremely difficult to read. Many of the character names in [Demon Slayer (Kimetsu no Yaiba)](https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba) fall into this category. For example, almost no one can read 不死川 玄弥 as "Shinazugawa Gennya" from the beginning.
 
-Names of places are sometimes hard to read for historical reasons.  For example, <ruby><rb>神居古潭</rb><rt>かむいこたん</rt></ruby>, <ruby><rb>温根沼</rb><rt>おんねとう</rt></ruby>, <ruby><rb>音威子府</rb><rt>おといねっぷ</rt></ruby> are names of places in Hokkaido (the northern island of Japan).  These names are hard to read since they came from the Ainu language, which is totally different from the Japanese language.
+Names of places are sometimes hard to read for historical reasons.  For example, <ruby><rb>神居古潭</rb><rt>かむいこたん</rt></ruby>, <ruby><rb>温根沼</rb><rt>おんねとう</rt></ruby>, <ruby><rb>音威子府</rb><rt>おといねっぷ</rt></ruby> are names of places in Hokkaido (the northern island of Japan).  These names are hard to read since they came from [the Ainu language](https://en.wikipedia.org/wiki/Ainu_people#Language), which is totally different from the Japanese language.
 
 In many cases, the first occurrence of a bizarre name is accompanied by ruby but the other occurrences are not.
