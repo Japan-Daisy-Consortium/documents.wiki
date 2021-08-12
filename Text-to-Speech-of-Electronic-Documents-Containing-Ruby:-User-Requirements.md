@@ -67,3 +67,55 @@ Here とうよう is a furigana and オリエント is a Gikun.
 ![織田信長 has upper-side ruby "1534〜82" and lower-side ruby おだのぶなが](https://japan-daisy-consortium.github.io/documents/ja/ruby_req/rdr002.png)
 
 Here おだのぶなが is a furigana and "1534-82" is an interlinear note.
+
+
+***
+The rest is the output of Deepl.
+
+
+***
+
+
+
+# 3. Either or both of the base characters and ruby
+
+There are three ways to read out both the parent character and the ruby, only the ruby, or only the parent character. There are also systems that allow you to switch between these methods. The following is a brief explanation of these three methods.
+
+3.1 Reading both the parent character and the ruby twice
+In many implementations, the parent character of a ruby is read out loud, and the ruby is read out loud next. In particular, screen readers read twice, except in some environments.
+
+1) For furigana
+Reading twice is a hindrance to understanding. This is true for both group ruby and monorubi. When a monorubi for a word consisting of multiple kanji is expressed with multiple rt elements, each kanji is read twice.
+
+This is illustrated by an example from "The Rich Man and the Chicken" by Miaki Ogawa. Note that the monorubi for "fresh" is expressed with two rt elements.
+
+Original text
+I thought I would raise a chicken, a hen, and lay new, fresh, and clean eggs, and eat them.
+
+Reading out loud
+I was thinking of raising a chicken hen, and laying a new and fresh egg, and eating it.
+
+In some cases, the meaning of the original text is changed by reading it twice.
+
+2) In the case of gikun
+The second reading is a good option.
+
+Inochi (life) may be read as "seimei inochi".
+
+3) Difficult-to-read names of people and places
+Reading the name twice is a hindrance to understanding.
+
+Genya Shinazugawa would be read as "Fushikawa Genya Shinazugawa Genya".
+
+4) In the case of interline notes
+A double reading is a good option.
+
+"For example, "Tokugawa Ieyasu 1543-1616, the last shogun of the Edo shogunate" could be read as "Tokugawa Ieyasu 1543-1616, the last shogun of the Edo shogunate.
+
+5) Rubi, which indicates the reading of the original text in language books, etc.
+Reading twice is a major hindrance to learning.
+
+In the example of 我去学校 (Uo Chu Shue Shao), even if Uo Chu Shue Shao is read in the Japanese style, it will not be helpful to learners because of the incorrect pronunciation and the four voices (tones). Katakana pronunciation is also useless in languages such as English.
+
+6) Double-sided rubi
+Since there are two rubi, it is read three times instead of twice. One of the rubrics is often a frigana, so the description in 1) applies. If the other ruby is a gikun, the description in 2) applies, and if it is a line-interval note, the description in 4) applies.
