@@ -3,7 +3,7 @@
 This document studies issues around the text-to-speech of HTML documents and EPUB publications containing ruby from the end user's point-of-view.
 Section 1 enumerates roles ruby plays in relation to base characters. Section 2 describes possible options of using base characters and/or ruby for text-to-speech, and discusses their advantages and disadvantages. Section 3 studies ruby markup issues around text-to-speech. Section 4 describes alternative mechanisms (SSML and PLS), Section 5 describes the use of ruby in Braille generation, and Section 6 describes ruby reading outside of EPUB and HTML.  A companion document studies implementation approaches.
 
-# 2.  The Role of Ruby
+# 2.  Roles of Ruby
 
 ## 2.1 Furigana
 
