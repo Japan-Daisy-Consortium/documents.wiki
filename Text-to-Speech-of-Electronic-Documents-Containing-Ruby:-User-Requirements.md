@@ -9,11 +9,13 @@ Section 1 enumerates roles ruby plays in relation to base characters. Section 2 
 
 The primary use of ruby is to indicate how to read CJK ideographic characters (furigana).
 
-Nowadays, it is not common to attach ruby to all CJK ideographic characters (general ruby).  Ruby is attached to difficult  CJK ideographic characters only (para ruby). Ruby is rarely used in business documents. It is used in books, newspapers, textbooks, teaching materials, etc.
+Nowadays, it is not common to attach ruby to all CJK ideographic characters (general ruby).  Ruby is typically attached to difficult CJK ideographic characters only (para ruby).
 
-Even for simple CJK ideographic characters, rubi may be added for some readers who have difficulty with kanji (in electronic documents, different rubi can be displayed for each reader). Such rubi are called furigana, which are added for accessibility. Again, this may be done in full ruby or only in paralubics.
+Ruby is used in trade books, newspapers, textbooks, teaching materials, etc., but is rarely used in business documents.
 
-In order to identify the reading of a kanji, simple kanji may be marked with rubi. This is common in names of people and places. For example, a person's name "Yamazaki" may be read as "Yamazaki" or "Yamasaki," i.e., cloudy or not cloudy.
+Even for simple CJK ideographic characters, ruby may be added for some readers who have difficulties with CJK ideographic characters (in electronic documents, ruby can be rendered differently for different users). Such ruby is called furigana-added-for-enhanced-accessibility.
+
+Some simple CJK ideographic characters have more than one possible reading and thus require ruby for disambiguation.  This is common in names of people and places. For example, a person's name "山崎" may be read as "Yamazaki" or "Yamasaki". 
 
 In the case of paralubics, the rubi is often applied only on the first appearance, and not on the second and subsequent appearances. The reason for this is that the reader should be able to read the text without the ruby.
 
