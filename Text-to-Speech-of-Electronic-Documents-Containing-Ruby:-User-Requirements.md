@@ -1,6 +1,7 @@
 # 1. Introduction
 
-This document summarizes the issues from the user's point of view when using text-to-speech to read HTML documents and EPUB books with ruby. Section 1 explains what role ruby plays in relation to the base characters. Section 2 describes the options of using either the parent text or the ruby for text-to-speech, and discusses their advantages and disadvantages. Section 3 describes the conversion from small print to transliteration, Section 4 describes methods other than ruby (SSML and PLS), Section 5 describes the use of ruby in Braille generation, and 6 describes ruby reading outside of EPUB and HTML. In addition, the implementation method is described in another article. 
+This document studies issues around the text-to-speech of HTML documents and EPUB publications containing ruby from the end user's point-of-view.
+Section 1 enumerates roles ruby plays in relation to base characters. Section 2 describes possible options of using base characters and/or ruby for text-to-speech, and discusses their advantages and disadvantages. Section 3 studies ruby markup issues around text-to-speech. Section 4 describes alternative mechanisms (SSML and PLS), Section 5 describes the use of ruby in Braille generation, and Section 6 describes ruby reading outside of EPUB and HTML.  A companion document studies implementation approaches.
 
 # 2.  The Role of Ruby
 
