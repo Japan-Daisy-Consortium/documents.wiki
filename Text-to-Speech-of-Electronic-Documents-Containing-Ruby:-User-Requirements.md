@@ -43,3 +43,13 @@ Character names in animation and novels are sometimes extremely difficult to rea
 Names of places are sometimes hard to read for historical reasons.  For example, <ruby><rb>神居古潭</rb><rt>かむいこたん</rt></ruby>, <ruby><rb>温根沼</rb><rt>おんねとう</rt></ruby>, <ruby><rb>音威子府</rb><rt>おといねっぷ</rt></ruby> are names of places in Hokkaido (the northern island of Japan).  These names are hard to read since they came from [the Ainu language](https://en.wikipedia.org/wiki/Ainu_people#Language), which is totally different from the Japanese language.
 
 In many cases, the first occurrence of a bizarre name is accompanied by ruby but the other occurrences are not.
+
+## 2.4 Interlinear notes
+
+Interlinear notes look similar to ruby.  The below note from JLreq (just before [4.2.2](https://www.w3.org/TR/jlreq/#note_numbers)) defines interlinear notes.
+
+> NOTE<br><br>Other than these styles of note, explanations of facts and persons in study aid books and history texts, and modern translations of Japanese classic texts are sometimes set between lines. These notes are called interlinear notes (see Figure 241).
+
+In the example shown in Figure 241, "Tokugawa Ieyasu" is accompanied by an interlinear note "1543-1616, the last shogun of the Edo shogunate". Other examples are: modern kana usage for historical kana usage, standard Japanese explanations for dialects, regular kanji for old or different characters, English names for Japanese names, and official names for abbreviations.
+
+One could argue that HTML ruby elements should not be used for representing interlinear notes (see [Kobayashi Sensei's mail](https://lists.w3.org/Archives/Public/public-i18n-japanese/2021AprJun/0051.html)). However, it is not difficult to imagine that ruby elements are actually used for representing interlinear notes.
