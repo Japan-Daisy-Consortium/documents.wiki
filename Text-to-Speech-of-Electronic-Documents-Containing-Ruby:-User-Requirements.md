@@ -36,7 +36,7 @@ Gikun is unlikely to be repeated.  Moreover, a different GIKUN may be added for 
 
 ## 2.3 Bizarre names of people and places
 
-Bizarre names of people in Japan are written in CJK ideographic characters but read as something completely different from the typical reading of the CJK ideographic characters.  For example, <ruby><rb>男</rb><rt>あだむ</rt></ruby> (where 男 (usually read as OTOKO) means "man" and あだむ is "Adam" in Kana) is a bizarre name.
+Bizarre names of people in Japan are written in CJK ideographic characters but read as something completely different from the typical reading of the CJK ideographic characters.  For example, <ruby><rb>男</rb><rt>あだむ</rt></ruby> is a bizarre name, where 男 (usually read as OTOKO) means "man" and あだむ is "Adam" in Kana.
 
 Character names in animation and novels are sometimes extremely difficult to read. Many of the character names in [Demon Slayer (Kimetsu no Yaiba)](https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba) fall into this category. For example, almost no one can read 不死川 玄弥 as "Shinazugawa Gennya" from the beginning.
 
@@ -46,7 +46,7 @@ In many cases, the first occurrence of a bizarre name is accompanied by ruby but
 
 ## 2.4 Interlinear notes
 
-Interlinear notes look similar to ruby.  The below note from JLreq (just before [4.2.2](https://www.w3.org/TR/jlreq/#note_numbers)) defines interlinear notes.
+Interlinear notes look similar to ruby.  A note from JLreq (just before [4.2.2](https://www.w3.org/TR/jlreq/#note_numbers)) introduces interlinear notes.
 
 > NOTE<br><br>Other than these styles of note, explanations of facts and persons in study aid books and history texts, and modern translations of Japanese classic texts are sometimes set between lines. These notes are called interlinear notes (see Figure 241).
 
