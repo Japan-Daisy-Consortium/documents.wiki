@@ -1,8 +1,8 @@
 # 1. Introduction
 
-This document studies issues around the text-to-speech of HTML documents and EPUB publications containing ruby from the end user's point-of-view.  A companion document (at present in Japanese only) studies implementation approaches.
+This document studies issues around the text-to-speech of HTML documents and EPUB publications containing ruby from the end user's point-of-view.  A companion document (at present in Japanese only) studies implementation issues.
 
-Section 2 enumerates roles ruby plays in relation to base characters. Section 3 describes possible options for using base characters and/or ruby for text-to-speech, and discusses their advantages and disadvantages. Section 4 studies ruby markup issues around text-to-speech. Section 5 introduces alternative mechanisms (SSML and PLS), Section 6 describes the use of ruby in Braille generation, and Section 7 describes ruby reading outside of EPUB and HTML.  
+Section 2 enumerates roles ruby plays in relation to base characters. Section 3 describes possible options for using base characters and/or ruby for text-to-speech, and discusses their advantages and disadvantages. Section 4 studies ruby markup issues around text-to-speech. Section 5 introduces alternative mechanisms (SSML and PLS), Section 6 describes the use of ruby in Braille generation, and Section 7 provides a brief summary of text-to-speech of Word documents and PDF documents containing ruby.
 
 # 2.  Roles of Ruby
 
@@ -37,7 +37,7 @@ Gikun is unlikely to be repeated.  Moreover, a different GIKUN may be added for 
 
 Bizarre names of people in Japan are written in CJK ideographic characters but read as something completely different from the typical reading of the CJK ideographic characters.  For example, <ruby><rb>男</rb><rt>あだむ</rt></ruby> is a bizarre name, where 男 (usually read as OTOKO) means "man" and あだむ is "Adam" in Kana.
 
-Character names in animation and novels are sometimes extremely difficult to read. Many of the character names in [Demon Slayer (Kimetsu no Yaiba)](https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba) fall into this category. For example, almost no one can read 不死川 玄弥 as "Shinazugawa Gennya" from the beginning.
+Character names in comics, animation and light novels are sometimes extremely difficult to read. Many of the character names in [Demon Slayer (Kimetsu no Yaiba)](https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba) fall into this category. For example, almost no one can read 不死川 玄弥 as "Shinazugawa Gennya" from the beginning.
 
 Names of places are sometimes hard to read for historical reasons.  For example, <ruby><rb>神居古潭</rb><rt>かむいこたん</rt></ruby>, <ruby><rb>温根沼</rb><rt>おんねとう</rt></ruby>, <ruby><rb>音威子府</rb><rt>おといねっぷ</rt></ruby> are names of places in Hokkaido (the northern island of Japan).  These names are hard to read since they came from [the Ainu language](https://en.wikipedia.org/wiki/Ainu_people#Language), which is totally different from the Japanese language.
 
