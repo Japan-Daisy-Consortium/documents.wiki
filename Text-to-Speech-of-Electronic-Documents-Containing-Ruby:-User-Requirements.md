@@ -75,14 +75,14 @@ The rest is the output of Deepl.
 
 ***
 
+# 3. Which should be read aloud, base characters or ruby, or both?
 
+There are three possible options: (1) both base characters and ruby, (2) ruby only, and (3) base characters only.
+Some systems allow users to select one of these options.  The remainder of this section examines these options.
 
-# 3. Either or both of the base characters and ruby
+# 3.1 Reading both base characters and ruby
 
-There are three ways to read out both the parent character and the ruby, only the ruby, or only the parent character. There are also systems that allow you to switch between these methods. The following is a brief explanation of these three methods.
-
-3.1 Reading both the parent character and the ruby twice
-In many implementations, the parent character of a ruby is read out loud, and the ruby is read out loud next. In particular, screen readers read twice, except in some environments.
+Many implementations, the parent character of a ruby is read out loud, and the ruby is read out loud next. In particular, screen readers read twice, except in some environments.
 
 1) For furigana
 Reading twice is a hindrance to understanding. This is true for both group ruby and monorubi. When a monorubi for a word consisting of multiple kanji is expressed with multiple rt elements, each kanji is read twice.
