@@ -1,8 +1,8 @@
 # 1. Introduction
 
-This document studies issues around the text-to-speech of HTML documents and EPUB publications containing ruby from the end user's point-of-view.  A companion document (at present in Japanese only) studies implementation issues.
+This document is a study of issues around the text-to-speech of HTML documents and EPUB publications containing ruby from the end user's point-of-view.  A companion document (at present in Japanese only) studies implementation issues.
 
-Section 2 enumerates roles ruby plays in relation to base characters. Section 3 describes possible options for using base characters and/or ruby for text-to-speech, and discusses their advantages and disadvantages. Section 4 studies ruby markup issues around text-to-speech. Section 5 introduces alternative mechanisms (SSML and PLS), Section 6 describes the use of ruby in Braille generation, and Section 7 provides a brief summary of text-to-speech of Word documents and PDF documents containing ruby.
+Section 2 enumerates roles ruby plays in relation to base characters. Section 3 describes possible options for using base characters and/or ruby for text-to-speech, and discusses pros and cons of each option. Section 4 shows ruby markup issues around text-to-speech. Section 5 introduces alternative mechanisms (SSML and PLS), Section 6 describes the use of ruby in Braille generation, and Section 7 provides a brief summary of text-to-speech of Word documents and PDF documents containing ruby.
 
 # 2.  Roles of Ruby
 
