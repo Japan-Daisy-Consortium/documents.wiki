@@ -108,13 +108,13 @@ Reading both is a sensible option.
 
 <ruby><rb>生命</rb><rt>いのち</rt></ruby> is read aloud as "Seimei Inochi", where "Seimei" is a loan word from Chinese and "Inochi" is a native Japanese word.  Both means life.
 
-3) Unusual names of people and places
+### 3) Unusual names of people and places
 
 Reading both can interfere with your understanding significantly. 
 
 <ruby><rb>不死川玄弥</rb><rt>しなずがわげんや</rt></ruby> ("Fushikawa Genya") is read aloud as "Fushikawa Genya Shinazugawa Genya", which suggests two persons rather than one person.
 
-4) Interlinear notes
+### 4) Interlinear notes
 
 Reading both is a sensible option.
 
@@ -125,10 +125,11 @@ which means "Tokugawa Ieyasu 1543-1616, the last shogun of the Edo shogunate".
 The rest is the output of Deepl.
 ***
 
-5) Rubi, which indicates the reading of the original text in language books, etc.
+### 5) Rubi, which indicates the reading of the original text in language books, etc.
 Reading twice is a major hindrance to learning.
 
 In the example of 我去学校 (Uo Chu Shue Shao), even if Uo Chu Shue Shao is read in the Japanese style, it will not be helpful to learners because of the incorrect pronunciation and the four voices (tones). Katakana pronunciation is also useless in languages such as English.
 
-6) Double-sided rubi
+### 6) Double-sided ruby
+
 Since there are two rubi, it is read three times instead of twice. One of the rubrics is often a frigana, so the description in 1) applies. If the other ruby is a gikun, the description in 2) applies, and if it is a line-interval note, the description in 4) applies.
