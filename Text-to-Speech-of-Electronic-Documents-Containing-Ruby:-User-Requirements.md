@@ -69,12 +69,6 @@ Here とうよう is a furigana and オリエント is a Gikun.
 Here おだのぶなが is a furigana and "1534-82" is an interlinear note.
 
 
-***
-The rest is the output of Deepl.
-
-
-***
-
 # 3. Which should be read aloud, base characters or ruby, or both?
 
 There are three possible options: (1) both base characters and ruby, (2) ruby only, and (3) base characters only.
@@ -85,7 +79,7 @@ Many implementations (screen readers, in particular) read aloud both: base chara
 
 ### 1) Furigana
 
-Reading both significantly hinders understanding.  This is true for both group ruby and mono ruby. 
+Reading both can interfere with your understanding significantly.  This is true for both group ruby and mono ruby. 
 
 Consider an example from "The Rich Man and the Chicken" by OGAWA Mimei. Note that the mono ruby for 新鮮 is expressed by two rt elements.
 
@@ -114,16 +108,22 @@ Reading both is a sensible option.
 
 <ruby><rb>生命</rb><rt>いのち</rt></ruby> is read aloud as "Seimei Inochi", where "Seimei" is a loan word from Chinese and "Inochi" is a native Japanese word.  Both means life.
 
+3) Unusual names of people and places
 
-3) Difficult-to-read names of people and places
-Reading the name twice is a hindrance to understanding.
+Reading both can interfere with your understanding significantly. 
 
-Genya Shinazugawa would be read as "Fushikawa Genya Shinazugawa Genya".
+<ruby><rb>不死川玄弥</rb><rt>しなずがわげんや</rt></ruby> ("Fushikawa Genya") is read aloud as "Fushikawa Genya Shinazugawa Genya", which suggests two persons rather than one person.
 
-4) In the case of interline notes
-A double reading is a good option.
+4) Interlinear notes
 
-"For example, "Tokugawa Ieyasu 1543-1616, the last shogun of the Edo shogunate" could be read as "Tokugawa Ieyasu 1543-1616, the last shogun of the Edo shogunate.
+Reading both is a sensible option.
+
+For example, <ruby><rb>徳川家康</rb><rt>1543-1616 江戸幕府最後の将軍</rt></ruby> is read aloud as "Tokugawa Ieyasu 1543-1616 Edo Bakufu Saigono Shougun", 
+which means "Tokugawa Ieyasu 1543-1616, the last shogun of the Edo shogunate".
+
+***
+The rest is the output of Deepl.
+***
 
 5) Rubi, which indicates the reading of the original text in language books, etc.
 Reading twice is a major hindrance to learning.
