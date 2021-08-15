@@ -33,9 +33,9 @@ For example:
 
 Gikun is unlikely to be repeated.  Moreover, a different GIKUN may be added for subsequent occurrences of the same base characters.  For example, the next occurrence of 生命 may well be <ruby><rb>生命</rb><rt>ライフ</rt></ruby> where ライフ ("life") is an English translation.
 
-## 2.3 Bizarre names of people and places
+## 2.3 Unusual names of people and places
 
-Bizarre names of people in Japan are written in CJK ideographic characters but read as something completely different from the typical reading of the CJK ideographic characters.  For example, <ruby><rb>男</rb><rt>あだむ</rt></ruby> is a bizarre name, where 男 (usually read as OTOKO) means "man" and あだむ is "Adam" in Kana.
+Unusual  names of people in Japan are written in CJK ideographic characters but read as something completely different from the typical reading of the CJK ideographic characters.  For example, <ruby><rb>男</rb><rt>あだむ</rt></ruby> is a n unusual name, where 男 (usually read as OTOKO) means "man" and あだむ is "Adam" in Kana.
 
 Character names in comics, animation and light novels are sometimes extremely difficult to read. Many of the character names in [Demon Slayer (Kimetsu no Yaiba)](https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba) fall into this category. For example, almost no one can read 不死川 玄弥 as "Shinazugawa Gennya" from the beginning.
 
@@ -79,28 +79,41 @@ The rest is the output of Deepl.
 
 There are three possible options: (1) both base characters and ruby, (2) ruby only, and (3) base characters only.
 
-# 3.1 Reading both base characters and ruby
+## 3.1 Reading both base characters and ruby
 
-Many implementations (screen readers, in particular) read aloud base characters first and read aloud ruby next.  For example, <ruby><rb>foo</rb><rt>bar</rt></ruby> is read aloud as "foo bar".
+Many implementations (screen readers, in particular) read aloud both: base characters and then ruby next.  For example, <ruby><rb>foo</rb><rt>bar</rt></ruby> is read aloud as "foo bar".
 
-1) Furigana
+### 1) Furigana
 
 Reading both significantly hinders understanding.  This is true for both group ruby and mono ruby. 
 
-This is illustrated by an example from "The Rich Man and the Chicken" by OGAWA Mimei. Note that the mono ruby for "fresh" is expressed with two rt elements.
+Consider an example from "The Rich Man and the Chicken" by OGAWA Mimei. Note that the mono ruby for 新鮮 is expressed by two rt elements.
 
-Original text
-I thought I would raise a chicken, a hen, and lay new, fresh, and clean eggs, and eat them.
+#### Original text
 
-Reading out loud
-I was thinking of raising a chicken hen, and laying a new and fresh egg, and eating it.
+<ruby><rb>鶏</rb><rt>にわとり</rt></ruby>でも<ruby><rb>飼</rb><rt>か</rt></ruby>って、<ruby><rb>新</rb><rt>しん</rt><rb>鮮</rb><rt>せん</rt></ruby>な<ruby>卵<rt>たまご</rt></ruby>を<ruby>産<rt>う</rt></ruby>まして<ruby>食<rt>た</rt></ruby>べようと<ruby>思<rt>おも</rt></ruby>いました。
 
-In some cases, the meaning of the original text is changed by reading it twice.
+This should be read aloud as 
+にわとりでもかって、しんせんなたまごをうましてたべようとおもいました。 
+(Niwatori demo katte shinsenna tamagowo umashite tabeyouto omoimashita.)
 
-2) In the case of gikun
-The second reading is a good option.
+Translation in English: I thought that I should raise a hen so that I can eat fresh eggs laid by it.
 
-Inochi (life) may be read as "seimei inochi".
+#### Reading
+
+にわとりにわとりでもかかって、しんしんせんせんなたまごたまごをううましてたたべようとおもおもいました。 
+(Niwatoriniwatori demo kakatte shinshinsensenna tamagotamagowo uumashite tatabeyouto omoomoimashita.)
+
+This reading does not make any sense.
+
+Moreover, in some cases, reading both completely changes the meaning (see [examples](http://www.asahi-net.or.jp/~eb2m-mrt/rubytest.html)).
+
+### 2) Gikun
+
+Reading both is a sensible option.
+
+<ruby><rb>生命</rb><rt>いのち</rt></ruby> is read aloud as "Seimei Inochi", where "Seimei" is a loan word from Chinese and "Inochi" is a native Japanese word.  Both means life.
+
 
 3) Difficult-to-read names of people and places
 Reading the name twice is a hindrance to understanding.
