@@ -78,16 +78,16 @@ The rest is the output of Deepl.
 # 3. Which should be read aloud, base characters or ruby, or both?
 
 There are three possible options: (1) both base characters and ruby, (2) ruby only, and (3) base characters only.
-Some systems allow users to select one of these options.  The remainder of this section examines these options.
 
 # 3.1 Reading both base characters and ruby
 
-Many implementations, the parent character of a ruby is read out loud, and the ruby is read out loud next. In particular, screen readers read twice, except in some environments.
+Many implementations (screen readers, in particular) read aloud base characters first and read aloud ruby next.  For example, <ruby><rb>foo</rb><rt>bar</rt></ruby> is read aloud as "foo bar".
 
-1) For furigana
-Reading twice is a hindrance to understanding. This is true for both group ruby and monorubi. When a monorubi for a word consisting of multiple kanji is expressed with multiple rt elements, each kanji is read twice.
+1) Furigana
 
-This is illustrated by an example from "The Rich Man and the Chicken" by Miaki Ogawa. Note that the monorubi for "fresh" is expressed with two rt elements.
+Reading both significantly hinders understanding.  This is true for both group ruby and mono ruby. 
+
+This is illustrated by an example from "The Rich Man and the Chicken" by OGAWA Mimei. Note that the mono ruby for "fresh" is expressed with two rt elements.
 
 Original text
 I thought I would raise a chicken, a hen, and lay new, fresh, and clean eggs, and eat them.
