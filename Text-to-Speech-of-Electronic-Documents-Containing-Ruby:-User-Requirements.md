@@ -16,7 +16,7 @@ Ruby is used in trade books, newspapers, textbooks, teaching materials, etc., bu
 
 Even for simple CJK ideographic characters, ruby may be added for some readers who have difficulties with CJK ideographic characters (in electronic documents, it is easy to make ruby visible or invisible based on user preferences). Such ruby is called furigana-added-for-enhanced-accessibility.
 
-Some simple CJK ideographic characters have more than one possible reading and thus require ruby for disambiguation.  This is common in names of people and places. For example, a person's name "山崎" may be read as "Yamazaki" or "Yamasaki". 
+Some simple CJK ideographic characters have more than one possible reading and thus require ruby for disambiguation.  This is common in names of people and places. For example, "山崎"　(a person's name) may be read as "Yamazaki" or "Yamasaki". 
 
 In the case of para ruby, ruby is often applied only on the first occurrence of a CJK ideographic character, and not on the second and subsequent occurrences, probably because users should learn from the first occurrence.
 
@@ -25,23 +25,23 @@ In the case of para ruby, ruby is often applied only on the first occurrence of 
 Especially in Japan, ruby is also used for indicating something different from the reading of a CJK ideographic character.
 Such ruby is called Gikun.  Gikun tends to be used in light novels and comics.
 
-For example: 
+Here are some examples of Gikun:
 
 * <ruby><rb>生命</rb><rt>いのち</rt></ruby> (the typical reading of 生命 is SEIMEI rather than いのち (INOCHI), where both 生命 and いのち mean "Life")
 * <ruby><rb>背景</rb><rt>バック</rt></ruby> (the typical reading of 背景 is HAIKEI rather than バック ("back"), which is an English translation)
 * <ruby><rb>牛乳</rb><rt>ミルク</rt></ruby> (the typical reading of 牛乳 is GYUUNYUU rather than ミルク ("milk"), which is an English translation)
 
-Gikun is unlikely to be repeated.  Moreover, a different GIKUN may be added for subsequent occurrences of the same base characters.  For example, the next occurrence of 生命 may well be <ruby><rb>生命</rb><rt>ライフ</rt></ruby> where ライフ ("life") is an English translation.
+Even when Gikun is used for a compound word, it is unlikely to be repeated for later occurrences of the same word.  Moreover, a different GIKUN may be added for subsequent occurrences of the same word.  For example, the next occurrence of 生命 may well be <ruby><rb>生命</rb><rt>ライフ</rt></ruby> where ライフ ("life") is an English translation.
 
 ## 2.3 Unusual names of people and places
 
-Unusual  names of people in Japan are written in CJK ideographic characters but read as something completely different from the typical reading of the CJK ideographic characters.  For example, <ruby><rb>男</rb><rt>あだむ</rt></ruby> is a n unusual name, where 男 (usually read as OTOKO) means "man" and あだむ is "Adam" in Kana.
+Unusual  names of people in Japan are written in CJK ideographic characters but read as something completely different from the typical reading of the CJK ideographic characters.  For example, <ruby><rb>男</rb><rt>あだむ</rt></ruby> is an unusual name, where 男 (usually read as OTOKO) means "man" and あだむ is "Adam" in Kana.
 
 Character names in comics, animation and light novels are sometimes extremely difficult to read. Many of the character names in [Demon Slayer (Kimetsu no Yaiba)](https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba) fall into this category. For example, almost no one can read 不死川 玄弥 as "Shinazugawa Gennya" from the beginning.
 
 Names of places are sometimes hard to read for historical reasons.  For example, <ruby><rb>神居古潭</rb><rt>かむいこたん</rt></ruby>, <ruby><rb>温根沼</rb><rt>おんねとう</rt></ruby>, <ruby><rb>音威子府</rb><rt>おといねっぷ</rt></ruby> are names of places in Hokkaido (the northern island of Japan).  These names are hard to read since they came from [the Ainu language](https://en.wikipedia.org/wiki/Ainu_people#Language), which is totally different from the Japanese language.
 
-In many cases, the first occurrence of a bizarre name is accompanied by ruby but the other occurrences are not.
+In many cases, the first occurrence of an unusual name is accompanied by ruby but the other occurrences are not.
 
 ## 2.4 Interlinear notes
 
@@ -58,7 +58,8 @@ One could argue that HTML ruby elements should not be used for representing inte
 In language books, ruby is sometimes used to indicate the reading of a foreign phrase in hiragana or katakana. For example, a Chinese phrase "我去学校" may have「ウオ チュー シュエシャオ」as ruby.
 
 ## 2.6 Double-sided Ruby
-A sequence of base characters may be accompanied by two ruby text chunks.  Typically, one of them is Furigana and the other is either a GIKUN or interlinear note.  In an [example in JLreq](https://www.w3.org/TR/jlreq/#fig2_3_12), 東南 is accompanied by たつみ and とうなん.  Here 東南 means "southeast", とうなん (TOUNAN) is a furigana, and たつみ (Tatsumi) is a GIKUN for 東南, since 辰巳 (read as たつみ) means the same direction as 東南.
+
+A sequence of base characters may be accompanied by two ruby text chunks.  Typically, one of them is Furigana and the other is either a GIKUN or interlinear note.  In [an example in JLreq](https://www.w3.org/TR/jlreq/#fig2_3_12), 東南 is accompanied by たつみ and とうなん.  Here 東南 means "southeast", とうなん (TOUNAN) is a furigana, and たつみ (Tatsumi) is a GIKUN, since 辰巳 (read as たつみ) means the same direction as 東南.
 
 ![東洋 has upper-side ruby オリエントand lower-side ruby とうよう](https://japan-daisy-consortium.github.io/documents/ja/ruby_req/rdr001.png)
 
@@ -79,7 +80,7 @@ Many implementations (screen readers, in particular) read aloud both: base chara
 
 ### 1) Furigana
 
-Reading both can interfere with your understanding significantly.  This is true for both group ruby and mono ruby. 
+Reading both interferes with your understanding significantly.  This is true for both group ruby and mono ruby. 
 
 Consider an example from "The Rich Man and the Chicken" by OGAWA Mimei. Note that the mono ruby for 新鮮 is expressed by two rt elements.
 
@@ -91,11 +92,11 @@ This should be read aloud as
 にわとりでもかって、しんせんなたまごをうましてたべようとおもいました。 
 (Niwatori demo katte shinsenna tamagowo umashite tabeyouto omoimashita.)
 
-Translation in English: I thought that I should raise a hen so that I can eat fresh eggs laid by it.
+Translation in English: I thought that I should raise a hen so that I can eat fresh eggs.
 
 #### Reading
 
-にわとりにわとりでもかかって、しんしんせんせんなたまごたまごをううましてたたべようとおもおもいました。 
+Reading both provides にわとりにわとりでもかかって、しんしんせんせんなたまごたまごをううましてたたべようとおもおもいました。 
 (Niwatoriniwatori demo kakatte shinshinsensenna tamagotamagowo uumashite tatabeyouto omoomoimashita.)
 
 This reading does not make any sense.
@@ -110,7 +111,7 @@ Reading both is a sensible option.
 
 ### 3) Unusual names of people and places
 
-Reading both can interfere with your understanding significantly. 
+Reading both interferes with your understanding significantly. 
 
 <ruby><rb>不死川玄弥</rb><rt>しなずがわげんや</rt></ruby> ("Fushikawa Genya") is read aloud as "Fushikawa Genya Shinazugawa Genya", which suggests two persons rather than one person.
 
@@ -121,15 +122,12 @@ Reading both is a sensible option.
 For example, <ruby><rb>徳川家康</rb><rt>1543-1616 江戸幕府最後の将軍</rt></ruby> is read aloud as "Tokugawa Ieyasu 1543-1616 Edo Bakufu Saigono Shougun", 
 which means "Tokugawa Ieyasu 1543-1616, the last shogun of the Edo shogunate".
 
-***
-The rest is the output of Deepl.
-***
+### 5) Ruby to indicate the reading of a foreign phrase in language books
 
-### 5) Rubi, which indicates the reading of the original text in language books, etc.
-Reading twice is a major hindrance to learning.
+Reading both interferes with your understanding significantly. 
 
-In the example of 我去学校 (Uo Chu Shue Shao), even if Uo Chu Shue Shao is read in the Japanese style, it will not be helpful to learners because of the incorrect pronunciation and the four voices (tones). Katakana pronunciation is also useless in languages such as English.
+In the example of 我去学校, even if ウオ チュー シュエシャオ is read aloud using the Japanese text-to-speech engine, the result will not be helpful to learners because of the incorrect pronunciation and four tones. Katakana pronunciation is also useless in languages such as English.
 
 ### 6) Double-sided ruby
 
-Since there are two rubi, it is read three times instead of twice. One of the rubrics is often a frigana, so the description in 1) applies. If the other ruby is a gikun, the description in 2) applies, and if it is a line-interval note, the description in 4) applies.
+Since there are two ruby text chunks, double-sided ruby leads to reading three times. One of the two is often a frigana, so the description in 1) applies. If the other ruby is a gikun, the description in 2) applies, and if it is an line-interlinear note, the description in 4) applies.
