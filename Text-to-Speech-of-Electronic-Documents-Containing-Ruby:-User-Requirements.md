@@ -156,9 +156,10 @@ Reading aloud ruby only provides an understandable result, but it does not prope
 
 ### 3) Unusual names of people and places
 
-Reading aloud ruby only works correctly.  However, if the first occurrence has ruby but the other occurrences do not, they are likely to be read aloud differently and thus be interpreted as different persons or places.
+Reading aloud ruby only works correctly.  However, if the first occurrence of a word has ruby and the other occurrences do not, they are likely to be read aloud differently and thus be interpreted as different persons or places.
 
-Genya Shinazugawa can be read out as "Genya Shinazugawa". However, assuming that no ruby is used except for the first appearance, the second and subsequent appearances will be read as "Fushikawa Genya".
+<ruby><rb>不死川玄弥</rb><rt>しなずがわげんや</rt></ruby> is read aloud as Shinazugawa Genya correctly.  But later occurrences of 不死川玄弥 is read aloud as Fushikawa Genya if they do not have ruby.
+
 
 However, there is a way around this by maintaining a correspondence table between kanji and ruby, as described in 1).
 
