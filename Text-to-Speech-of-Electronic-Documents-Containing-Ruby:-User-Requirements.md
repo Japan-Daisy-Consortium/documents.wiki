@@ -138,7 +138,7 @@ Since there are two ruby text chunks, double-sided ruby leads to reading aloud t
 In this option, ruby is read aloud but base character are not.  For example, <ruby><rb>foo</rb><rt>bar</rt></ruby> is read aloud as "bar".
 
 
-## 1) The case of furigana
+## 1) Furigana
 
 Reading aloud ruby only typically provides to not-incorrect-but-unnatural results. In addition, it sometimes causes mistakes in deciding whether へ should be read aloud as え (/e/) or へ (/he/)  and whether は should be read aloud as わ (/wa/) or は (/ha/). Since reading aloud ruby does not use CJK ideographic characters, morphological analysis often fails and dictionaries for pronunciation cannot be used.
 
@@ -148,15 +148,15 @@ Even with ruby-first reading, it is possible to use the parent character for fri
 
 If the frigana is assigned only for the first occurrence, there is a risk that the text will be read out differently for all other occurrences. One way to avoid this problem is for the text-to-speech engine to maintain a table of correspondences between kanji and rubi.
 
-### 2) The case of Yoshikun
+### 2) Gikun
 
-Ruby-first reading does not make the meaning unclear, but it does not properly convey the author's intention.
+Reading aloud ruby only provides an understandable result, but it does not properly convey the author's intention.
 
-<ruby><rb>Life</rb><rt>Inochi</rt></ruby> would be read out as "inochi".
+<ruby><rb>Life</rb><rt>Inochi</rt></ruby> would be read aloud as "inochi".
 
-### 3) Difficult to read names of people and places
+### 3) Unusual names of people and places
 
-Ruby priority reading works correctly, but there is a danger that the first occurrence and non-first occurrence will be thought to be different people.
+Reading aloud ruby only works correctly.  However, if the first occurrence has ruby but the other occurrences do not, they are likely to be read aloud differently and thus be interpreted as different persons or places.
 
 Genya Shinazugawa can be read out as "Genya Shinazugawa". However, assuming that no ruby is used except for the first appearance, the second and subsequent appearances will be read as "Fushikawa Genya".
 
