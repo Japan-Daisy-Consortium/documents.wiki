@@ -137,16 +137,15 @@ Since there are two ruby text chunks, double-sided ruby leads to reading aloud t
  
 In this option, ruby is read aloud but base character are not.  For example, <ruby><rb>foo</rb><rt>bar</rt></ruby> is read aloud as "bar".
 
-
 ## 1) Furigana
 
-Reading aloud ruby only typically provides to not-incorrect-but-unnatural results. In addition, it sometimes causes mistakes in deciding whether へ should be read aloud as え (/e/) or へ (/he/)  and whether は should be read aloud as わ (/wa/) or は (/ha/). Since reading aloud ruby does not use CJK ideographic characters, morphological analysis often fails and dictionaries for pronunciation cannot be used.
+Reading aloud ruby only typically provides not-incorrect-but-unnatural results. In addition, it sometimes causes mistakes in deciding whether へ should be read aloud as え (/e/) or へ (/he/) and whether は should be read aloud as わ (/wa/) or は (/ha/).  This is because morphological analysis often fails and dictionaries for pronunciation cannot be used since kana characters are used instead of CJK ideographic characters.
 
-There are two reasons for this: morphological analysis does not work correctly in ruby-first reading because it uses only kana, not kanji, and it does not make use of dictionaries with idiomatic readings and accents.
+Even when this option is used, it might be wise to ignore furigana-added-for-enhanced-accessibility but rely on the parent characters.
 
-Even with ruby-first reading, it is possible to use the parent character for frigana that is added for accessibility.
-
-If the frigana is assigned only for the first occurrence, there is a risk that the text will be read out differently for all other occurrences. One way to avoid this problem is for the text-to-speech engine to maintain a table of correspondences between kanji and rubi.
+If furigana is assigned only for the first occurrence of a word, there is a risk that the text will be read out differently for all other occurrences.
+ 
+Note: One way to avoid this problem is for the text-to-speech engine to maintain a table of correspondences between ruby base and ruby.
 
 ### 2) Gikun
 
@@ -158,7 +157,7 @@ Reading aloud ruby only provides an understandable result, but it does not prope
 
 Reading aloud ruby only works correctly.  However, if the first occurrence of a word has ruby and the other occurrences do not, they are likely to be read aloud differently and thus be interpreted as different persons or places.
 
-<ruby><rb>不死川玄弥</rb><rt>しなずがわげんや</rt></ruby> is read aloud as Shinazugawa Genya correctly.  But later occurrences of 不死川玄弥 is read aloud as Fushikawa Genya if they do not have ruby.
+<ruby><rb>不死川玄弥</rb><rt>しなずがわげんや</rt></ruby> is read aloud as Shinazugawa Genya correctly.  But later occurrences of 不死川玄弥 are read aloud as Fushikawa Genya if they do not have ruby.
 
 
 However, there is a way around this by maintaining a correspondence table between kanji and ruby, as described in 1).
@@ -177,9 +176,9 @@ In the example of "我去学校" (Uo Chu Shue Shao), even if Uo Chu Shue Shao is
 
 ### 6) Double-sided ruby
 
-When using ruby priority reading, two rubi will be read and the parent character will be ignored. One of the rubi is often a frigana, so the description in 1) applies. If the other ruby is a gikun, the description in 2) applies, and if it is a line note, the description in 4) applies.
+When using ruby priority reading, two rubi will be read and the parent character will be ignored. One of the rubi is often a frigana, so the description in 1) applies. If the other ruby is a Gikun, the description in 2) applies, and if it is a line note, the description in 4) applies.
 
-### 3.3 Reading out only the parent character
+### 3.3 Reading aloud base characters only
 
 This is a reading function that reads out only the parent character and not the ruby.
 
