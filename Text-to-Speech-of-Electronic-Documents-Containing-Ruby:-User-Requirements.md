@@ -74,13 +74,13 @@ Here おだのぶなが is a furigana and "1534-82" is an interlinear note.
 
 There are three possible options: (1) both base characters and ruby, (2) ruby only, and (3) base characters only.
 
-## 3.1 Reading both base characters and ruby
+## 3.1 Reading aloud both base characters and ruby
 
-Many implementations (screen readers, in particular) read aloud both: base characters and then ruby next.  For example, <ruby><rb>foo</rb><rt>bar</rt></ruby> is read aloud as "foo bar".
+In this option, base characters are read aloud first and ruby is then read aloud.  Many implementations (screen readers, in particular) support this option only.  For example, <ruby><rb>foo</rb><rt>bar</rt></ruby> is read aloud as "foo bar".
 
 ### 1) Furigana
 
-Reading both interferes with your understanding significantly.  This is true for both group ruby and mono ruby. 
+Reading aloud both interferes with your understanding significantly.  This is true for both group ruby and mono ruby. 
 
 Consider an example from "The Rich Man and the Chicken" by OGAWA Mimei. Note that the mono ruby for 新鮮 is expressed by two rt elements.
 
@@ -105,29 +105,119 @@ Moreover, in some cases, reading both completely changes the meaning (see [examp
 
 ### 2) Gikun
 
-Reading both is a sensible option.
+Reading aloud both is a sensible option.
 
 <ruby><rb>生命</rb><rt>いのち</rt></ruby> is read aloud as "Seimei Inochi", where "Seimei" is a loan word from Chinese and "Inochi" is a native Japanese word.  Both means life.
 
 ### 3) Unusual names of people and places
 
-Reading both interferes with your understanding significantly. 
+Reading aloud both interferes with your understanding significantly. 
 
 <ruby><rb>不死川玄弥</rb><rt>しなずがわげんや</rt></ruby> ("Fushikawa Genya") is read aloud as "Fushikawa Genya Shinazugawa Genya", which suggests two persons rather than one person.
 
 ### 4) Interlinear notes
 
-Reading both is a sensible option.
+Reading aloud both is a sensible option.
 
 For example, <ruby><rb>徳川家康</rb><rt>1543-1616 江戸幕府最後の将軍</rt></ruby> is read aloud as "Tokugawa Ieyasu 1543-1616 Edo Bakufu Saigono Shougun", 
 which means "Tokugawa Ieyasu 1543-1616, the last shogun of the Edo shogunate".
 
 ### 5) Ruby to indicate the reading of a foreign phrase in language books
 
-Reading both interferes with your understanding significantly. 
+Reading aloud both interferes with your understanding significantly. 
 
 In the example of 我去学校, even if ウオ チュー シュエシャオ is read aloud using the Japanese text-to-speech engine, the result will not be helpful to learners because of the incorrect pronunciation and four tones. Katakana pronunciation is also useless in languages such as English.
 
 ### 6) Double-sided ruby
 
-Since there are two ruby text chunks, double-sided ruby leads to reading three times. One of the two is often a frigana, so the description in 1) applies. If the other ruby is a gikun, the description in 2) applies, and if it is an line-interlinear note, the description in 4) applies.
+Since there are two ruby text chunks, double-sided ruby leads to reading aloud three times. One of the two is often a frigana, so the description in 1) applies. If the other ruby is a Gikun, the description in 2) applies, and if it is an line-interlinear note, the description in 4) applies.
+
+
+## 3.2 Reading aloud ruby only
+ 
+In this option, ruby is read aloud but base character are not.  For example, <ruby><rb>foo</rb><rt>bar</rt></ruby> is read aloud as "bar".
+
+
+## 1) The case of furigana
+
+Reading aloud ruby only typically provides to not-incorrect-but-unnatural results. In addition, it sometimes causes mistakes in deciding whether へ should be read aloud as え (/e/) or へ (/he/)  and whether は should be read aloud as わ (/wa/) or は (/ha/). Since reading aloud ruby does not use CJK ideographic characters, morphological analysis often fails and dictionaries for pronunciation cannot be used.
+
+There are two reasons for this: morphological analysis does not work correctly in ruby-first reading because it uses only kana, not kanji, and it does not make use of dictionaries with idiomatic readings and accents.
+
+Even with ruby-first reading, it is possible to use the parent character for frigana that is added for accessibility.
+
+If the frigana is assigned only for the first occurrence, there is a risk that the text will be read out differently for all other occurrences. One way to avoid this problem is for the text-to-speech engine to maintain a table of correspondences between kanji and rubi.
+
+### 2) The case of Yoshikun
+
+Ruby-first reading does not make the meaning unclear, but it does not properly convey the author's intention.
+
+<ruby><rb>Life</rb><rt>Inochi</rt></ruby> would be read out as "inochi".
+
+### 3) Difficult to read names of people and places
+
+Ruby priority reading works correctly, but there is a danger that the first occurrence and non-first occurrence will be thought to be different people.
+
+Genya Shinazugawa can be read out as "Genya Shinazugawa". However, assuming that no ruby is used except for the first appearance, the second and subsequent appearances will be read as "Fushikawa Genya".
+
+However, there is a way around this by maintaining a correspondence table between kanji and ruby, as described in 1).
+
+### 4) In the case of endnotes between lines
+
+In many cases, the ruby-first reading becomes unintelligible.
+
+If "1543-1616 Edobakufusaigo no shogun" is used for "Tokugawa Ieyasu", it will be read out as "1543-1616 Edobakufusaigo no shogun" and the meaning will be understood, but if only "1543-1616" is used, it will not be understood at all.
+
+### 5) Rubi, which is the reading of the original text in language books, etc.
+
+The use of rubrics as a priority in reading is a major hindrance to learning.
+
+In the example of "我去学校" (Uo Chu Shue Shao), even if Uo Chu Shue Shao is read out in the Japanese style, it will not be helpful to learners because of the inaccurate pronunciation and the four tones (tones). Katakana pronunciation is also useless in languages such as English.
+
+### 6) Double-sided ruby
+
+When using ruby priority reading, two rubi will be read and the parent character will be ignored. One of the rubi is often a frigana, so the description in 1) applies. If the other ruby is a gikun, the description in 2) applies, and if it is a line note, the description in 4) applies.
+
+### 3.3 Reading out only the parent character
+
+This is a reading function that reads out only the parent character and not the ruby.
+
+### 1) In the case of furigana
+
+It is up to the text-to-speech engine to determine whether or not the parent-character-first reading function produces correct results.
+
+The Ministry of Internal Affairs and Communications' [Guidelines for producing e-books that support accessibility through text-to-speech](https://www.soumu.go.jp/main_content/000354698.pdf) (2015) states the following
+
+> The characters that can be read out loud by TTS software are currently limited to the JIS X 0208:1997 range, and almost half of the JIS characters are not read out loud.
+Almost half of the JIS characters are not available for reading out loud.
+
+There are many cases where words made up of kanji characters in JIS X 0208 cannot be read out loud correctly.
+
+As more emphasis is placed on accessibility, and as text-to-speech engines are improved, it is expected that more and more words will be read out correctly. However, there are cases where the text-to-speech engine
+There are some cases where the reading cannot be identified (such as the aforementioned "Yamazaki").
+
+### 2) The case of gikun
+
+The parent-character priority reading results in a perfectly understandable result. However, since gikun is ignored, the author's intent is not completely conveyed.
+
+Inochi (life) is read out as "seimei".
+
+### 3) Difficult-to-read names of people and places
+
+The parent-character priority reading often results in the wrong reading, but it is not confusing because it produces the same result for the first and subsequent readings.
+
+Genya Fushikawa will be read as "Genya Fushikawa", and the same reading will be used for names without ruby other than the first occurrence.
+
+### 4) Line spacing notes
+
+The parent-character priority reading will result in a perfectly understandable result. However, since interline notes are ignored, the author's intent is not completely understood.
+
+If "Tokugawa Ieyasu" is written as "1543-1616, the last shogun of the Edo shogunate", only "Tokugawa Ieyasu" will be read out loud.
+
+### 5) Rubi to indicate the reading of the original text in language books, etc.
+
+Parenthetical priority reading is most appropriate when an appropriate natural language is identified and read out loud by a text-to-speech engine in that language. On the other hand, if the natural language fails to be identified or the text-to-speech engine for that language is not available, learning is hampered.
+
+### 6) Bilateral Ruby
+
+Parenthetical priority reading will ignore the two rubi and read the parenthetical. Since one of the rubi is often a frigana, the description in 1) applies. If the other ruby is a gikun, the description in 2) applies, and if it is a line-spacing note, the description in 4) applies.
