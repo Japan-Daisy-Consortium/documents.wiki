@@ -49,7 +49,7 @@ Interlinear notes look similar to ruby.  A note from JLreq (just before [4.2.2](
 
 > NOTE<br><br>Other than these styles of note, explanations of facts and persons in study aid books and history texts, and modern translations of Japanese classic texts are sometimes set between lines. These notes are called interlinear notes (see Figure 241).
 
-In the example shown in Figure 241, "Tokugawa Ieyasu" is accompanied by an interlinear note "1543-1616, the last shogun of the Edo shogunate". Other examples are: a modern kana phrase as an interlinear note for a historical kana phrase, a standard Japanese expression as an interlinear note for an expression in a dialect, a modern CJK ideographic character as an interlinear note for a traditional CJK ideographic character, an English text chunk as an interlinear note for a Japanese text chunk, and an official name as an interlinear note for an abbreviated name.
+In the example shown in Figure 241, 徳川家康 (Tokugawa Ieyasu) is accompanied by an interlinear note "1543-1616 江戸幕府最後の将軍" (1543-1616 the last shogun of the Edo shogunate). Other examples are: a modern kana phrase as an interlinear note for a historical kana phrase, a standard Japanese expression as an interlinear note for an expression in a dialect, a modern CJK ideographic character as an interlinear note for a traditional CJK ideographic character, an English text chunk as an interlinear note for a Japanese text chunk, and an official name as an interlinear note for an abbreviated name.
 
 One could argue that HTML ruby elements should not be used for representing interlinear notes (see [Kobayashi Sensei's mail](https://lists.w3.org/Archives/Public/public-i18n-japanese/2021AprJun/0051.html)). However, it is not difficult to imagine that ruby elements are actually used for representing interlinear notes.
 
@@ -151,7 +151,7 @@ Note: One way to avoid this problem is for the text-to-speech engine to maintain
 
 Reading aloud ruby only provides an understandable result, but it does not properly convey the author's intention.
 
-<ruby><rb>Life</rb><rt>Inochi</rt></ruby> would be read aloud as "inochi".
+<ruby><rb>生命</rb><rt>いのち</rt></ruby> would be read aloud as いのち ("inochi").
 
 ### 3) Unusual names of people and places
 
@@ -159,14 +159,13 @@ Reading aloud ruby only works correctly.  However, if the first occurrence of a 
 
 <ruby><rb>不死川玄弥</rb><rt>しなずがわげんや</rt></ruby> is read aloud as Shinazugawa Genya correctly.  But later occurrences of 不死川玄弥 are read aloud as Fushikawa Genya if they do not have ruby.
 
+However, a walkaround as described in the note in 1) is available.
 
-However, there is a way around this by maintaining a correspondence table between kanji and ruby, as described in 1).
+### 4) Interlinear notes
 
-### 4) In the case of endnotes between lines
+Reading aloud ruby only provides incomprehensible results often.
 
-In many cases, the ruby-first reading becomes unintelligible.
-
-If "1543-1616 Edobakufusaigo no shogun" is used for "Tokugawa Ieyasu", it will be read out as "1543-1616 Edobakufusaigo no shogun" and the meaning will be understood, but if only "1543-1616" is used, it will not be understood at all.
+If "1543-1616 江戸幕府最後の将軍" is attached to 徳川家康 as ruby, it will be read aloud as "1543-1616 エドバクフサイゴノショウグン" (1543-1616 the last shogun of the Edo shogunate), which is understandable. But if only "1543-1616" is attached as ruby, the result is "1543-1616" which is not under
 
 ### 5) Rubi, which is the reading of the original text in language books, etc.
 
