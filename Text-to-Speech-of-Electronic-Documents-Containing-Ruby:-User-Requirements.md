@@ -16,9 +16,9 @@ Ruby is used in trade books, newspapers, textbooks, teaching materials, etc., bu
 
 Even for simple CJK ideographic characters, ruby may be added for some readers who have difficulties with CJK ideographic characters (in electronic documents, it is easy to make ruby visible or invisible based on user preferences). Such ruby is called furigana-added-for-enhanced-accessibility.
 
-Some simple CJK ideographic characters have more than one possible reading and thus require ruby for disambiguation.  This is common in names of people and places. For example, "山崎"　(a person's name) may be read as "Yamazaki" or "Yamasaki". 
+Some simple CJK ideographic characters have more than one possible reading and thus require ruby for disambiguation.  This is common for names of people and places. For example, "山崎" (a person's name) may be read as "Yamazaki" or "Yamasaki". 
 
-In the case of para ruby, ruby is often applied only on the first occurrence of a CJK ideographic character, and not on the second and subsequent occurrences, probably because users should learn from the first occurrence.
+In the case of para ruby, ruby is often attached to the first occurrence of a CJK ideographic character, and not on the second and subsequent occurrences of the same character, probably because users should learn from the first occurrence.
 
 ## 2.2 Gikun
 
@@ -31,11 +31,11 @@ Here are some examples of Gikun:
 * <ruby><rb>背景</rb><rt>バック</rt></ruby> (the typical reading of 背景 is HAIKEI rather than バック ("back"), which is an English translation)
 * <ruby><rb>牛乳</rb><rt>ミルク</rt></ruby> (the typical reading of 牛乳 is GYUUNYUU rather than ミルク ("milk"), which is an English translation)
 
-Even when Gikun is used for a compound word, it is unlikely to be repeated for later occurrences of the same word.  Moreover, a different GIKUN may be added for subsequent occurrences of the same word.  For example, the next occurrence of 生命 may well be <ruby><rb>生命</rb><rt>ライフ</rt></ruby> where ライフ ("life") is an English translation.
+Even when Gikun is used for a compound word, it is unlikely to be repeated for later occurrences of the same word.  Moreover, different GIKUN may be added for subsequent occurrences of the same word.  For example, the next occurrence of 生命 may well be <ruby><rb>生命</rb><rt>ライフ</rt></ruby> where ライフ ("life") is an English translation.
 
 ## 2.3 Unusual names of people and places
 
-Unusual  names of people in Japan are written in CJK ideographic characters but read as something completely different from the typical reading of the CJK ideographic characters.  For example, <ruby><rb>男</rb><rt>あだむ</rt></ruby> is an unusual name, where 男 (usually read as OTOKO) means "man" and あだむ is "Adam" in Kana.
+Unusual names of people in Japan are written in CJK ideographic characters but read as something completely different from the typical reading of the CJK ideographic characters.  For example, <ruby><rb>男</rb><rt>あだむ</rt></ruby> is an unusual name, where 男 (usually read as OTOKO) means "man" and あだむ is "Adam" in Kana.
 
 Character names in comics, animation and light novels are sometimes extremely difficult to read. Many of the character names in [Demon Slayer (Kimetsu no Yaiba)](https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba) fall into this category. For example, almost no one can read 不死川 玄弥 as "Shinazugawa Gennya" from the beginning.
 
