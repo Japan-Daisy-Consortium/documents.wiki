@@ -96,42 +96,42 @@ Translation in English: I thought that I should raise a hen so that I can eat fr
 
 #### Reading
 
-Reading both provides:<br/> 
+The option of reading aloud both provides:<br/> 
 にわとりにわとりでもかかって、しんしんせんせんなたまごたまごをううましてたたべようとおもおもいました。 
 (Niwatoriniwatori demo kakatte shinshinsensenna tamagotamagowo uumashite tatabeyouto omoomoimashita.)
 
-This reading does not make any sense.
+This reading does not make any sense at all.
 
 Moreover, in some cases, reading both completely changes the meaning (see [examples](http://www.asahi-net.or.jp/~eb2m-mrt/rubytest.html)).
 
 ### 2) Gikun
 
-Reading aloud both is a sensible option.
+The option of reading aloud both is sensible.
 
 <ruby><rb>生命</rb><rt>いのち</rt></ruby> is read aloud as "Seimei Inochi", where "Seimei" is a loan word from Chinese and "Inochi" is a native Japanese word.  Both means life.
 
 ### 3) Unusual names of people and places
 
-Reading aloud both interferes with your understanding significantly. 
+The option of reading aloud both interferes with readers' understanding significantly. 
 
 <ruby><rb>不死川玄弥</rb><rt>しなずがわげんや</rt></ruby> ("Fushikawa Genya") is read aloud as "Fushikawa Genya Shinazugawa Genya", which suggests two persons rather than one person.
 
 ### 4) Interlinear notes
 
-Reading aloud both is a sensible option.
+The option of reading aloud both is sensible.
 
 For example, <ruby><rb>徳川家康</rb><rt>1543-1616 江戸幕府最後の将軍</rt></ruby> is read aloud as "Tokugawa Ieyasu 1543-1616 Edo Bakufu Saigono Shougun", 
 which means "Tokugawa Ieyasu 1543-1616, the last shogun of the Edo shogunate".
 
 ### 5) Ruby to indicate the reading of a foreign phrase in language books
 
-Reading aloud both interferes with your understanding significantly. 
+The option of reading aloud both interferes with readers' understanding significantly.  
 
 In the example of 我去学校, even if ウオ チュー シュエシャオ is read aloud using the Japanese text-to-speech engine, the result will not be helpful to learners because of the incorrect pronunciation and four tones. Katakana pronunciation is also useless in languages such as English.
 
 ### 6) Double-sided ruby
 
-Since there are two ruby text chunks, double-sided ruby leads to reading aloud three times. One of the two is often a frigana, so the description in 1) applies. If the other ruby is a Gikun, the description in 2) applies, and if it is an line-interlinear note, the description in 4) applies.
+Since there are two ruby text chunks, double-sided ruby leads to reading aloud three times. One of the two is often a furigana, so the description in 1) applies. If the other ruby is a Gikun, the description in 2) applies; if it is an interlinear note, the description in 4) applies.
 
 
 ## 3.2 Reading aloud ruby only
