@@ -140,35 +140,35 @@ In this option, ruby is read aloud but base character are not.  For example, <ru
 
 ## 1) Furigana
 
-Reading aloud ruby only typically provides not-incorrect-but-unnatural results. In addition, it sometimes causes mistakes in deciding whether へ should be read aloud as え (/e/) or へ (/he/) and whether は should be read aloud as わ (/wa/) or は (/ha/).  This is because morphological analysis often fails and dictionaries for pronunciation cannot be used since kana characters are used instead of CJK ideographic characters.
+The option of reading aloud ruby only typically provides not-incorrect-but-unnatural results. In addition, it sometimes causes mistakes in deciding whether へ should be read aloud as え (/e/) or へ (/he/) and whether は should be read aloud as わ (/wa/) or は (/ha/).  This is because morphological analysis often fails and dictionaries for pronunciation cannot be used since kana characters are used instead of CJK ideographic characters.
 
 Even when this option is used, it might be wise to ignore furigana-added-for-enhanced-accessibility but rely on the parent characters.
 
-If furigana is assigned only for the first occurrence of a word, there is a risk that the text will be read out differently for all other occurrences.
+If furigana is assigned only for the first occurrence of a word, there is a risk that the same text will be read aloud differently for different occurrences.
  
-Note: One way to avoid this problem is for the text-to-speech engine to maintain a table of correspondences between ruby base and ruby.
+Note: One way to avoid this problem is for the text-to-speech engine to maintain a correspondence table between base characters and ruby.
 
 ### 2) Gikun
 
-Reading aloud ruby only provides an understandable result, but it does not properly convey the author's intention.
+The option of reading aloud ruby only provides an understandable result, but it does not properly convey the author's intention.
 
-<ruby><rb>生命</rb><rt>いのち</rt></ruby> would be read aloud as いのち ("inochi").
+<ruby><rb>生命</rb><rt>いのち</rt></ruby> will be read aloud as いのち ("inochi").
 
 ### 3) Unusual names of people and places
 
-Reading aloud ruby only works correctly.  However, if the first occurrence of a word has ruby and the other occurrences do not, they are likely to be read aloud differently and thus be interpreted as different persons or places.
+The option of reading aloud ruby only works correctly.  However, if the first occurrence of a name is accompanied by ruby and the other occurrences are not, different occurrences are likely to be read aloud differently and thus be interpreted as different persons or places.
 
-<ruby><rb>不死川玄弥</rb><rt>しなずがわげんや</rt></ruby> is read aloud as Shinazugawa Genya correctly.  But later occurrences of 不死川玄弥 are read aloud as Fushikawa Genya if they do not have ruby.
+For example, <ruby><rb>不死川玄弥</rb><rt>しなずがわげんや</rt></ruby> is read aloud as Shinazugawa Genya correctly.  But later occurrences of 不死川玄弥 are read aloud as Fushikawa Genya if they do not have ruby.
 
-However, a walkaround as described in the note in 1) is available.
+Note: A workaround is available as described in the note in 1).
 
 ### 4) Interlinear notes
 
-Reading aloud ruby only provides incomprehensible results often.
+The option of reading aloud ruby provides incomprehensible results often.
 
-If "1543-1616 江戸幕府最後の将軍" is attached to 徳川家康 as ruby, it will be read aloud as "1543-1616 エドバクフサイゴノショウグン" (1543-1616 the last shogun of the Edo shogunate), which is understandable. But if only "1543-1616" is attached as ruby, the result is "1543-1616" which is not under
+If "1543-1616 江戸幕府最後の将軍" is attached to 徳川家康 as ruby, it will be read aloud as "1543-1616 エドバクフサイゴノショウグン" (1543-1616 the last shogun of the Edo shogunate), which is reasonable. But if only "1543-1616" is attached as ruby, the result is "1543-1616" which does not make any sense.
 
-### 5) Rubi, which is the reading of the original text in language books, etc.
+### 5) Ruby, which is the reading of the original text in language books, etc.
 
 The use of rubrics as a priority in reading is a major hindrance to learning.
 
