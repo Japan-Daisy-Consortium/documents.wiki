@@ -51,11 +51,11 @@ Interlinear notes look similar to ruby.  A note from JLreq (just before [4.2.2](
 
 In the example shown in Figure 241, 徳川家康 (Tokugawa Ieyasu) is accompanied by an interlinear note "1543-1616 江戸幕府最後の将軍" (1543-1616 the last shogun of the Edo shogunate). Other examples are: a modern kana phrase as an interlinear note for a historical kana phrase, a standard Japanese expression as an interlinear note for an expression in a dialect, a modern CJK ideographic character as an interlinear note for a traditional CJK ideographic character, an English text chunk as an interlinear note for a Japanese text chunk, and an official name as an interlinear note for an abbreviated name.
 
-One could argue that HTML ruby elements should not be used for representing interlinear notes (see [Kobayashi Sensei's mail](https://lists.w3.org/Archives/Public/public-i18n-japanese/2021AprJun/0051.html)). However, it is not difficult to imagine that ruby elements are actually used for representing interlinear notes.
+One could argue that HTML ruby elements should not be used for representing interlinear notes (see [Kobayashi Sensei's mail in Japanese](https://lists.w3.org/Archives/Public/public-i18n-japanese/2021AprJun/0051.html)). However, it is not difficult to imagine that ruby elements are actually used for representing interlinear notes.
 
-## 2.5 Ruby to indicate the reading of a foreign phrase in language books 
+## 2.5 Ruby to indicate the reading of a foreign phrase in language textbooks 
 
-In language books, ruby is sometimes used to indicate the reading of a foreign phrase in hiragana or katakana. For example, a Chinese phrase "我去学校" may have「ウオ チュー シュエシャオ」as ruby.
+In language textbooks, ruby is sometimes used to indicate the reading of a foreign phrase in hiragana or katakana. For example, a Chinese phrase "我去学校" may have「ウオ チュー シュエシャオ」as ruby.
 
 ## 2.6 Double-sided Ruby
 
@@ -80,9 +80,9 @@ In this option, base characters are read aloud first and ruby is then read aloud
 
 ### 1) Furigana
 
-Reading aloud both interferes with your understanding significantly.  This is true for both group ruby and mono ruby. 
+The option of reading aloud both interferes with readers' understanding significantly.  This is true for both group ruby and mono ruby. 
 
-Consider an example from "The Rich Man and the Chicken" by OGAWA Mimei. Note that the mono ruby for 新鮮 is expressed by two rt elements.
+Consider an example from "The Rich Man and the Chicken" by　小川未明 (OGAWA Mimei). Note that the mono ruby for 新鮮 is expressed by two rt elements.
 
 #### Original text
 
