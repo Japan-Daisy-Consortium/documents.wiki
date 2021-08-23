@@ -1,6 +1,6 @@
 # 1. Introduction
 
-We study issues around the text-to-speech of HTML documents and EPUB publications containing ruby.  These issues are crucial for accessibility, but they have been unrecognized widely.  This document focuses on user requirements, while a companion document (now in Japanese only) focuses on implementation issues.
+We study issues around the text-to-speech of HTML documents and EPUB publications containing ruby.  Ruby and its typographical characteristics are well documented in JLreq and Simple Ruby, but text-to-speech issues have been unrecognized widely.  This document focuses on issues from the , while a companion document (now in Japanese only) focuses on implementation issues.
 
 Section 2 enumerates the roles ruby plays in relation to base characters. Section 3 describes possible options for using base characters and/or ruby for text-to-speech, and discusses pros and cons of each option. Section 4 shows ruby markup issues around text-to-speech. Section 5 introduces alternative mechanisms (SSML and PLS), Section 6 describes the use of ruby in Braille generation, and Section 7 provides a brief summary of text-to-speech of Word documents and PDF documents containing ruby.
 
@@ -220,3 +220,6 @@ Parenthetical priority reading is most appropriate when an appropriate natural l
 ### 6) Bilateral Ruby
 
 Parenthetical priority reading will ignore the two rubi and read the parenthetical. Since one of the rubi is often a frigana, the description in 1) applies. If the other ruby is a gikun, the description in 2) applies, and if it is a line-spacing note, the description in 4) applies.
+
+* Requirements for Japanese Text Layout (W3C Working Group Note), available at https://www.w3.org/TR/jlreq/.
+* Rules for Simple Placement of Japanese Ruby (W3C First Public Working Draft), available at https://www.w3.org/TR/simple-ruby/.
