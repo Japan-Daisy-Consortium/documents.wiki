@@ -221,5 +221,41 @@ Parenthetical priority reading is most appropriate when an appropriate natural l
 
 Parenthetical priority reading will ignore the two rubi and read the parenthetical. Since one of the rubi is often a frigana, the description in 1) applies. If the other ruby is a gikun, the description in 2) applies, and if it is a line-spacing note, the description in 4) applies.
 
+# 5.Alternatives to ruby
+## 5.1 SSML
+
+SSML is used by speech synthesis engines for reading, and is not involved in display. Since SSML can express even accent information, it can control speech more accurately than ruby.
+
+On the other hand, SSML has the disadvantage that it greatly increases the cost of document creation. Although there are examples of SSML being used in digital textbooks, it is unlikely that it will be widely used in general e-books.
+
+## 5.2 PLS
+While SSML is a method of specifying reading information for kanji characters in a document, Pronunciation Lexicon Specification (PLS) is an externally stored reading dictionary. If you associate a specific PLS dictionary with an HTML document, the entire HTML document will use this reading dictionary.
+
+PLS can be a powerful tool for difficult-to-read names of people and places.
+
+The advantage of using PLS is that the reading will be the same whether it is the first time or the second time or later. 6.
+
+# 6. Use of Ruby for Automatic Braille Translation
+
+Generating Braille from EPUB books and HTML documents is expected to become important in the future.
+
+Japanese Braille is written based on information about the reading of characters. There is no distinction between kanji, hiragana, and katakana (except for Han Braille). In Japanese Braille, a space called a "mass space" must be inserted at each sentence break. In addition, in Braille, the particles "ha" and "he" are written as they are pronounced, "wa" and "e", and the elongated sound "u" is written using long vowels. To do this correctly, natural language processing is required. However, unlike in the case of speechreading, accents are not relevant.
+
+When generating Braille, the problem is how to convert Chinese characters into Braille. If the reading cannot be determined, it cannot be converted into correct Braille. As in the case of speechreading, ruby can be used to determine the reading, and PLS and SSML are available as alternatives.
+
+For furigana and difficult-to-read names of people and places, it is advantageous to use Braille for the parent characters in order to perform natural language processing correctly, and it is advantageous to use Braille for rubi in order to avoid misreading kanji notation. It is also possible to use both parent characters and rubi.
+
+# 7. Document formats other than HTML and EPUB
+
+## 7.1 MS Word
+
+MS Word reads aloud neither base characters nor ruby. Therefore, text-to-speech does not work when ruby is used.
+
+## 7.2 PDF
+
+Ruby in PDF documents is represented as separate lines containing tiny characters.  The relationship between base characters and ruby is not explicitly represented.
+
+Some implementations read aloud the ruby line first and then read the original line, which contains the parent character.  Such implementations provides incomprehensible results.  Other implementations simply ignore ruby lines.  Subsection 3.3 applies to these implementations.
+
 * Requirements for Japanese Text Layout (W3C Working Group Note), available at https://www.w3.org/TR/jlreq/.
 * Rules for Simple Placement of Japanese Ruby (W3C First Public Working Draft), available at https://www.w3.org/TR/simple-ruby/.
