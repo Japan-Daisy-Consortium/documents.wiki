@@ -1,6 +1,6 @@
 # 1. Introduction
 
-We are concerned about issues around the text-to-speech of HTML documents and EPUB publications containing ruby. 　Although typographical characteristics of ruby have been covered by JLreq and Simple Ruby, text-to-speech issues have been unrecognized widely. This document focuses on user requirements, while a companion document (now in Japanese only) focuses on implementation issues.
+We are concerned about issues around the text-to-speech of HTML documents and EPUB publications containing ruby.  Although typographical characteristics of ruby have been covered by JLreq and Simple Ruby, text-to-speech issues have been unrecognized widely. This document focuses on user requirements, while a companion document (now in Japanese only) focuses on implementation issues.
 
 Section 2 enumerates the roles ruby plays in relation to base characters. Section 3 describes possible options for using base characters and/or ruby for the text-to-speech and discusses the pros and cons of each option. Section 4 shows ruby markup issues around the text-to-speech. Section 5 introduces alternative mechanisms (SSML and PLS), Section 6 describes the use of ruby in translating HTML or EPUB to braille, and Section 7 provides a brief summary of the text-to-speech of Word documents and PDF documents containing ruby.
 
