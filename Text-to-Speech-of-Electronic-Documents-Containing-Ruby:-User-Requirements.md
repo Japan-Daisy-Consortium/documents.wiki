@@ -55,7 +55,7 @@ One could argue that HTML ruby elements should not be used for representing inte
 
 ## 2.5 Ruby to indicate the reading of a foreign phrase in language textbooks 
 
-In language textbooks, ruby is sometimes used to indicate the reading of a foreign phrase in hiragana or katakana. For example, a Chinese phrase "我去学校" may have「ウオ チュー シュエシャオ」as ruby.
+In language textbooks, ruby is sometimes used to indicate the reading of a foreign phrase in hiragana or katakana. For example, a Chinese phrase 我去学校 may have ウオ チュー シュエシャオ as ruby.
 
 ## 2.6 Double-sided Ruby
 
@@ -131,8 +131,7 @@ In the example of 我去学校, even if ウオ チュー シュエシャオ is r
 
 ### 6) Double-sided ruby
 
-Since there are two ruby text chunks, double-sided ruby leads to reading aloud three times. One of the two is often a furigana, so the description in 1) applies. If the other ruby is a Gikun, the description in 2) applies; if it is an interlinear note, the description in 4) applies.
-
+Since there are two ruby text chunks, double-sided ruby leads to reading aloud three times. One of the ruby text chunks is typically furigana, so the description in 1) applies. If the other ruby text chunk is a Gikun, the description in 2) applies; if it is an interlinear note, the description in 4) applies.
 
 ## 3.2 Reading aloud ruby only
  
@@ -140,7 +139,7 @@ In this option, ruby is read aloud but base character are not.  For example, <ru
 
 ## 1) Furigana
 
-The option of reading aloud ruby only typically provides not-incorrect-but-unnatural results. In addition, it sometimes causes mistakes in deciding whether へ should be read aloud as え (/e/) or へ (/he/) and whether は should be read aloud as わ (/wa/) or は (/ha/).  This is because morphological analysis often fails and dictionaries for pronunciation cannot be used since kana characters are used instead of CJK ideographic characters.
+The option of reading aloud ruby only typically provides not-incorrect-but-unnatural results. In addition, it sometimes causes mistakes in deciding whether へ should be read aloud as え (/e/) or へ (/he/) and whether は should be read aloud as わ (/wa/) or は (/ha/).  This is beaucase the morphological analysis does not work properly and pronunciation dictionaries for compound words cannot be used, as kana characters are used instead of CJK ideographic characters.
 
 Even when this option is used, it might be wise to ignore furigana-added-for-enhanced-accessibility but rely on the parent characters.
 
@@ -168,15 +167,15 @@ The option of reading aloud ruby provides incomprehensible results often.
 
 If "1543-1616 江戸幕府最後の将軍" is attached to 徳川家康 as ruby, it will be read aloud as "1543-1616 エドバクフサイゴノショウグン" (1543-1616 the last shogun of the Edo shogunate), which is reasonable. But if only "1543-1616" is attached as ruby, the result is "1543-1616" which does not make any sense.
 
-### 5) Ruby, which is the reading of the original text in language books, etc.
+### 5) Ruby to indicate the reading of a foreign phrase in language books
 
-The use of rubrics as a priority in reading is a major hindrance to learning.
+The option of reading aloud ruby only interferes with readers' understanding significantly.  
 
-In the example of "我去学校" (Uo Chu Shue Shao), even if Uo Chu Shue Shao is read out in the Japanese style, it will not be helpful to learners because of the inaccurate pronunciation and the four tones (tones). Katakana pronunciation is also useless in languages such as English.
+In the example of 我去学校 (ウオ チュー シュエシャオ), even if ウオ チュー シュエシャオ is read out in the Japanese style, it will not be helpful to learners because of the inaccurate pronunciation and the four tones (tones). Katakana pronunciation is also useless in languages such as English.
 
 ### 6) Double-sided ruby
 
-When using ruby priority reading, two rubi will be read and the parent character will be ignored. One of the rubi is often a frigana, so the description in 1) applies. If the other ruby is a Gikun, the description in 2) applies, and if it is a line note, the description in 4) applies.
+The option of reading aloud ruby only makes both of the ruby text chunks be read aloud while ignoring base characters.  Since one of the ruby text chunks is typically furigana, the description in 1) applies. If the other ruby text chunk is a Gikun, the description in 2) applies; if it is an interlinear note, the description in 4) applies.
 
 ### 3.3 Reading aloud base characters only
 
