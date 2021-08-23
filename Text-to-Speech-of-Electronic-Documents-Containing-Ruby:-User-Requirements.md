@@ -80,7 +80,7 @@ In this option, base characters are read aloud first and ruby is then read aloud
 
 ### 1) Furigana
 
-The option of reading aloud both interferes with readers' understanding significantly.  This is true for both group ruby and mono ruby. 
+The option of reading aloud both interferes with readers' understanding significantly.  This is true for both [group ruby](https://www.w3.org/TR/jlreq/#term.group-ruby) and [mono ruby](https://www.w3.org/TR/jlreq/#term.mono-ruby). 
 
 Consider an example from "The Rich Man and the Chicken" by　小川未明 (OGAWA Mimei). Note that the mono ruby for 新鮮 is expressed by two rt elements.
 
