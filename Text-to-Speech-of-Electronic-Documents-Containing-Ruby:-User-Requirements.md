@@ -1,14 +1,14 @@
 # 1. Introduction
 
-We study issues around the text-to-speech of HTML documents and EPUB publications containing ruby.  Ruby and its typographical characteristics are well documented in JLreq and Simple Ruby, but text-to-speech issues have been unrecognized widely.  This document focuses on user requirements, while a companion document (now in Japanese only) focuses on implementation issues.
+We are concerned about issues around the text-to-speech of HTML documents and EPUB publications containing ruby. 　Although typographical characteristics of ruby have been covered by JLreq and Simple Ruby, text-to-speech issues have been unrecognized widely. This document focuses on user requirements, while a companion document (now in Japanese only) focuses on implementation issues.
 
-Section 2 enumerates the roles ruby plays in relation to base characters. Section 3 describes possible options for using base characters and/or ruby for the text-to-speech, and discusses the pros and cons of each option. Section 4 shows ruby markup issues around text-to-speech. Section 5 introduces alternative mechanisms (SSML and PLS), Section 6 describes the use of ruby in translating HTML or EPUB to Braille, and Section 7 provides a brief summary of the text-to-speech of Word documents and PDF documents containing ruby.
+Section 2 enumerates the roles ruby plays in relation to base characters. Section 3 describes possible options for using base characters and/or ruby for the text-to-speech and discusses the pros and cons of each option. Section 4 shows ruby markup issues around the text-to-speech. Section 5 introduces alternative mechanisms (SSML and PLS), Section 6 describes the use of ruby in translating HTML or EPUB to braille, and Section 7 provides a brief summary of the text-to-speech of Word documents and PDF documents containing ruby.
 
-# 2.  Roles of Ruby
+# 2. Roles of Ruby
 
 ## 2.1 Furigana
 
-The primary use of ruby is to indicate how to read CJK ideographic characters (furigana).
+The primary use of ruby is to indicate how to read CJK ideographic characters ([furigana](https://www.w3.org/TR/2020/NOTE-jlreq-20200811/#term.furigana)).
 
 Nowadays, it is not common to attach ruby to all CJK ideographic characters ([general ruby](https://www.w3.org/TR/jlreq/#term.general-ruby)).  Ruby is typically attached to difficult CJK ideographic characters only ([para ruby](https://www.w3.org/TR/jlreq/#term.para-ruby)).
 
