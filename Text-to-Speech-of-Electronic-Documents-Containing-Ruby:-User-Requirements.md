@@ -82,13 +82,13 @@ In this option, base characters are read aloud first and ruby is then read aloud
 
 The option of reading aloud both interferes with readers' understanding significantly.  This is true for both [group ruby](https://www.w3.org/TR/jlreq/#term.group-ruby) and [mono ruby](https://www.w3.org/TR/jlreq/#term.mono-ruby). 
 
-Consider an example from "The Rich Man and the Chicken" by　小川未明 (OGAWA Mimei). Note that the mono ruby for 新鮮 is expressed by two rt elements.
+Consider an example from "The Rich Man and the Chicken" by 小川未明 (OGAWA Mimei). Note that the mono ruby for 新鮮 is expressed by two rt elements: one for 新 and the other is for 鮮.
 
 #### Original text
 
 <ruby><rb>鶏</rb><rt>にわとり</rt></ruby>でも<ruby><rb>飼</rb><rt>か</rt></ruby>って、<ruby><rb>新</rb><rt>しん</rt><rb>鮮</rb><rt>せん</rt></ruby>な<ruby>卵<rt>たまご</rt></ruby>を<ruby>産<rt>う</rt></ruby>まして<ruby>食<rt>た</rt></ruby>べようと<ruby>思<rt>おも</rt></ruby>いました。
 
-This should be read aloud as 
+If there is no ruby, this should be read aloud as:<br/> 
 にわとりでもかって、しんせんなたまごをうましてたべようとおもいました。 
 (Niwatori demo katte shinsenna tamagowo umashite tabeyouto omoimashita.)
 
@@ -96,7 +96,8 @@ Translation in English: I thought that I should raise a hen so that I can eat fr
 
 #### Reading
 
-Reading both provides にわとりにわとりでもかかって、しんしんせんせんなたまごたまごをううましてたたべようとおもおもいました。 
+Reading both provides:<br/> 
+にわとりにわとりでもかかって、しんしんせんせんなたまごたまごをううましてたたべようとおもおもいました。 
 (Niwatoriniwatori demo kakatte shinshinsensenna tamagotamagowo uumashite tatabeyouto omoomoimashita.)
 
 This reading does not make any sense.
