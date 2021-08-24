@@ -223,6 +223,22 @@ Parenthetical priority reading is most appropriate when an appropriate natural l
 ### 6) Double-sided ruby
 
 Parenthetical priority reading will ignore the two rubi and read the parenthetical. Since one of the rubi is often a frigana, the description in 1) applies. If the other ruby is a gikun, the description in 2) applies, and if it is a line-spacing note, the description in 4) applies.
+# 4. miscellaneous issues about ruby markup
+## 4.1 Conversion from small writing characters to parallel characters
+In modern kana orthography, sulcus and 促音 are expressed with small writing characters ("ja", "ju", "yo", "k"). However, in the case of rubi, they are often expressed using juji ("ya", "yu", "yo", "ts") instead of kanaji to prevent the characters from becoming too small. See the note at the end of 3.3.3 Character Size for Ruby in Japanese Typography Requirements.
+
+CSS has a function (full-size-kana in CSS text-transform) that converts small characters into regular characters. By using this function, you can use small writing characters for rubi when creating HTML documents, but use lined writing characters when displaying them. In this way, it is easy to obtain the sulci and prompt sounds when reading out the ruby. On the other hand, if the ruby is written in parallel, it is not easy to obtain the sulci and 促音.
+
+## 4.2 Whether to use a single ruby element per idiom
+It has been argued that it is better to create one ruby element for the entire idiom, rather than one ruby element for each parent character, even when applying monorubi to an idiom. In other words, if the two parent letters of "life" are assigned "sei" and "mei" as monorubi, then instead of creating a separate ruby element for each of sei and mei, only one ruby element should be created.
+
+The advantage of having a single ruby element for the entire idiom is that you can use CSS to control whether the layout should be monorubi or idiomatic ruby. It is also pointed out that it is easy to create a table of correspondences between idioms and rubrics when rubrics are used for reading out loud.
+
+## 4.3 How to clearly indicate that a word is a frigana added for accessibility
+If it is clearly indicated in the markup that the furigana is added for accessibility, it can be displayed for some readers who have difficulty with kanji, but not for other readers. It is necessary to establish a standard explicit method.
+
+## 4.4 How to clearly indicate that the text is a gikun or line note
+It was discussed in Section 3 that the reading of yikun and interline notes differs from other cases. There is a need to standardize the markup method to clearly indicate that a text is a gikun or interline note.
 
 # 5.Alternatives to ruby
 ## 5.1 SSML
