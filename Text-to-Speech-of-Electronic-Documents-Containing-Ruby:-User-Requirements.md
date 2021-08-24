@@ -256,11 +256,26 @@ The advantage of using PLS is that the reading will be the same whether it is th
 
 # 6. Use of Ruby for Automatic Braille Translation
 
-Rendering of HTML documents and EPUB publications as braille is expected to become important in the future.
+Conversion of HTML documents and EPUB publications as braille is
+expected to become important in the near future.
 
-Japanese Braille is written based on information about the reading of characters. There is no distinction between kanji, hiragana, and katakana (except for Han Braille). In Japanese braille, a space called a "mass space" must be inserted at each sentence break. In addition, in braille, the particles "ha" and "he" are written as they are pronounced, "wa" and "e", and the elongated sound "u" is written using long vowels. To do this correctly, natural language processing is required. However, unlike in the case of text-to-speech, accents are not relevant.
+Japanese braille does not have CJK ideographic characters and does not
+distinguish hiragana and katakana.  (Note: Han braille has CJK
+ideographic characters, but it is not widely used.)
 
-When generating Braille, the problem is how to convert Chinese characters into Braille. If the reading cannot be determined, it cannot be converted into correct Braille. As in the case of speechreading, ruby can be used to determine the reading, and PLS and SSML are available as alternatives.
+Braille has some syntactical differences from the Japanese writing
+system.  First, the space character is inserted as delimiters between
+words.  Second, two Japanese particles はand へ are written as they
+are pronounced; that is, は and へ are represented as if they were わ
+and え.  Third, う pronounced as the elongated sound is represented by
+the long vowel character.
+
+Natural language processing is required for handling these differences
+in the conversion to braille.  But, unlike in the case of
+text-to-speech, accents are not relevant.
+
+
+When generating Braille, the problem is how to convert CJK idegraphic characters into Braille. If the reading cannot be determined, it cannot be converted into correct Braille. As in the case of speechreading, ruby can be used to determine the reading, and PLS and SSML are available as alternatives.
 
 For furigana and difficult-to-read names of people and places, it is advantageous to use Braille for the parent characters in order to perform natural language processing correctly, and it is advantageous to use Braille for rubi in order to avoid misreading kanji notation. It is also possible to use both parent characters and ruby.
 
