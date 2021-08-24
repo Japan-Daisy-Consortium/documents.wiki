@@ -243,9 +243,11 @@ It was discussed in Section 3 that the reading of yikun and interline notes diff
 # 5.Alternatives to ruby
 ## 5.1 SSML
 
-SSML is used by speech synthesis engines for reading, and is not involved in display. Since SSML can express even accent information, it can control speech more accurately than ruby.
+In EPUB publications, [SSML](https://www.w3.org/TR/speech-synthesis11/) attributes can be attached to XHTML elements for specifying phonemic/phonetic pronunciations.  SSML attributes are used by text-to-speech engines for speech synthesis but they are not used for visual rendering.  SSML can control text-to-speech much better than ruby.
 
-On the other hand, SSML has the disadvantage that it greatly increases the cost of document creation. Although there are examples of SSML being used in digital textbooks, it is unlikely that it will be widely used in general e-books.
+However, it has been reported that attaching SSML to CJK ideographic characters thoroughly significantly increases the authoring cost.  Although
+SSML has been used by some textbook publishers in Japan, it is unlikely to be widely used for trade books.
+
 
 ## 5.2 PLS
 While SSML is a method of specifying reading information for kanji characters in a document, Pronunciation Lexicon Specification (PLS) is an externally stored reading dictionary. If you associate a specific PLS dictionary with an HTML document, the entire HTML document will use this reading dictionary.
