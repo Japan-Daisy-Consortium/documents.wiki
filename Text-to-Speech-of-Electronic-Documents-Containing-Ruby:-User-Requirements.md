@@ -248,13 +248,11 @@ In EPUB publications, [SSML](https://www.w3.org/TR/speech-synthesis11/) attribut
 However, it has been reported that attaching SSML to CJK ideographic characters thoroughly significantly increases the authoring cost.  Although
 SSML has been used by some textbook publishers in Japan, it is unlikely to be widely used for trade books.
 
-
 ## 5.2 PLS
-While SSML is a method of specifying reading information for kanji characters in a document, Pronunciation Lexicon Specification (PLS) is an externally stored reading dictionary. If you associate a specific PLS dictionary with an HTML document, the entire HTML document will use this reading dictionary.
 
-PLS can be a powerful tool for difficult-to-read names of people and places.
+While SSML attributes are embedded within XHTML content documents in EPUB publications, PLS dictionaries (see Pronunciation Lexicon Specification) in EPUB publications are stored externally to and referenced by XHTML content documents.  A PLS dictionary contains a collection of words or phrases containing pronunciation information.
 
-The advantage of using PLS is that the reading will be the same whether it is the first time or the second time or later. 6.
+PLS is a powerful mechanism for the text-to-speech of unusual names of people and places.  Every occurrence of a word or phrase is read aloud in the same way regardless of ruby.
 
 # 6. Use of Ruby for Automatic Braille Translation
 
@@ -275,7 +273,6 @@ the long vowel character.
 Natural language processing is required for handling these differences
 in the conversion to braille.  But, unlike in the case of
 text-to-speech, accents are not relevant.
-
 
 When generating Braille, the problem is how to convert CJK idegraphic characters into Braille. If the reading cannot be determined, it cannot be converted into correct Braille. As in the case of speechreading, ruby can be used to determine the reading, and PLS and SSML are available as alternatives.
 
