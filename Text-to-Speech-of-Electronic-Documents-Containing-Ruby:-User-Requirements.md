@@ -266,9 +266,9 @@ For furigana and difficult-to-read names of people and places, it is advantageou
 
 # 7. Document formats other than HTML and EPUB
 
-## 7.1 MS Word
+## 7.1 OOXML
 
-MS Word reads aloud neither base characters nor ruby. Therefore, text-to-speech does not work when ruby is used.
+Microsoft Word reads aloud neither base characters nor ruby. Therefore, text-to-speech does not work when ruby is used.
 
 ## 7.2 PDF
 
