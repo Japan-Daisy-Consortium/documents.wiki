@@ -135,27 +135,27 @@ Since there are two ruby text chunks, double-sided ruby leads to reading aloud t
 
 ## 3.2 Reading aloud ruby only
  
-In this option, ruby is read aloud but base character are not.  For example, <ruby><rb>foo</rb><rt>bar</rt></ruby> is read aloud as "bar".
+In this option, ruby is read aloud but base characters are not.  For example, <ruby><rb>foo</rb><rt>bar</rt></ruby> is read aloud as "bar".
 
 ## 1) Furigana
 
-The option of reading aloud ruby only typically provides not-incorrect-but-unnatural results. In addition, it sometimes causes mistakes in deciding whether へ should be read aloud as え (/e/) or へ (/he/) and whether は should be read aloud as わ (/wa/) or は (/ha/).  This is beaucase the morphological analysis does not work properly and pronunciation dictionaries for compound words cannot be used, as kana characters are used instead of CJK ideographic characters.
+The option of reading aloud ruby only typically provides not-incorrect-but-unnatural results. In addition, it sometimes causes mistakes in deciding whether へ should be read aloud as え (/e/) or へ (/he/) and whether は should be read aloud as わ (/wa/) or は (/ha/).  This is because the morphological analysis does not work properly and pronunciation dictionaries for compound words cannot be used, as kana characters are used instead of CJK ideographic characters.
 
-Even when this option is used, it might be wise to ignore furigana-added-for-enhanced-accessibility but rely on the parent characters.
+Even when this option is used, it might be wise to ignore furigana-added-for-enhanced-accessibility but rely on base characters.
 
-If furigana is assigned only for the first occurrence of a word, there is a risk that the same text will be read aloud differently for different occurrences.
+If furigana is assigned only for the first occurrence of a word, there is a risk that the first occurrence and the others are read aloud differently.
  
 Note: One way to avoid this problem is for the text-to-speech engine to maintain a correspondence table between base characters and ruby.
 
 ### 2) Gikun
 
-The option of reading aloud ruby only provides an understandable result, but it does not properly convey the author's intention.
+The option of reading aloud ruby only provides an understandable result but does not properly convey the author's intention.
 
 <ruby><rb>生命</rb><rt>いのち</rt></ruby> will be read aloud as いのち ("inochi").
 
 ### 3) Unusual names of people and places
 
-The option of reading aloud ruby only works correctly.  However, if the first occurrence of a name is accompanied by ruby and the other occurrences are not, different occurrences are likely to be read aloud differently and thus be interpreted as different persons or places.
+The option of reading aloud ruby only works correctly.  However, if the first occurrence of a name is accompanied by ruby and the other occurrences are not, the first occurrence is read aloud differently from the others thus suggesting different persons or places.
 
 For example, <ruby><rb>不死川玄弥</rb><rt>しなずがわげんや</rt></ruby> is read aloud as Shinazugawa Genya correctly.  But later occurrences of 不死川玄弥 are read aloud as Fushikawa Genya if they do not have ruby.
 
@@ -175,11 +175,13 @@ In the example of 我去学校 (ウオ チュー シュエシャオ), even if �
 
 ### 6) Double-sided ruby
 
-The option of reading aloud ruby only makes both of the ruby text chunks be read aloud while ignoring base characters.  Since one of the ruby text chunks is typically furigana, the description in 1) applies. If the other ruby text chunk is a Gikun, the description in 2) applies; if it is an interlinear note, the description in 4) applies.
+The option of reading aloud ruby only makes two ruby text chunks be read aloud while ignoring base characters.  Since one of the ruby text chunks is typically furigana, the description in 1) applies. If the other ruby text chunk is a Gikun, the description in 2) applies; if it is an interlinear note, the description in 4) applies.
 
 ### 3.3 Reading aloud base characters only
 
 This is a reading function that reads out only the parent character and not the ruby.
+
+In this option, base characters are read aloud but ruby is not.  For example, <ruby><rb>foo</rb><rt>bar</rt></ruby> is read aloud as "foo".
 
 ### 1) In the case of furigana
 
