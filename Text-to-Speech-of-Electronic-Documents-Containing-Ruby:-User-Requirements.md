@@ -237,13 +237,13 @@ The advantage of using PLS is that the reading will be the same whether it is th
 
 # 6. Use of Ruby for Automatic Braille Translation
 
-Generating Braille from EPUB books and HTML documents is expected to become important in the future.
+Rendering of HTML documents and EPUB publications as braille is expected to become important in the future.
 
-Japanese Braille is written based on information about the reading of characters. There is no distinction between kanji, hiragana, and katakana (except for Han Braille). In Japanese Braille, a space called a "mass space" must be inserted at each sentence break. In addition, in Braille, the particles "ha" and "he" are written as they are pronounced, "wa" and "e", and the elongated sound "u" is written using long vowels. To do this correctly, natural language processing is required. However, unlike in the case of speechreading, accents are not relevant.
+Japanese Braille is written based on information about the reading of characters. There is no distinction between kanji, hiragana, and katakana (except for Han Braille). In Japanese braille, a space called a "mass space" must be inserted at each sentence break. In addition, in braille, the particles "ha" and "he" are written as they are pronounced, "wa" and "e", and the elongated sound "u" is written using long vowels. To do this correctly, natural language processing is required. However, unlike in the case of text-to-speech, accents are not relevant.
 
 When generating Braille, the problem is how to convert Chinese characters into Braille. If the reading cannot be determined, it cannot be converted into correct Braille. As in the case of speechreading, ruby can be used to determine the reading, and PLS and SSML are available as alternatives.
 
-For furigana and difficult-to-read names of people and places, it is advantageous to use Braille for the parent characters in order to perform natural language processing correctly, and it is advantageous to use Braille for rubi in order to avoid misreading kanji notation. It is also possible to use both parent characters and rubi.
+For furigana and difficult-to-read names of people and places, it is advantageous to use Braille for the parent characters in order to perform natural language processing correctly, and it is advantageous to use Braille for rubi in order to avoid misreading kanji notation. It is also possible to use both parent characters and ruby.
 
 # 7. Document formats other than HTML and EPUB
 
@@ -255,7 +255,7 @@ MS Word reads aloud neither base characters nor ruby. Therefore, text-to-speech 
 
 Ruby in PDF documents is represented as separate lines containing tiny characters.  The relationship between base characters and ruby is not explicitly represented.
 
-Some implementations read aloud the ruby line first and then read the original line, which contains the parent character.  Such implementations provides incomprehensible results.  Other implementations simply ignore ruby lines.  Subsection 3.3 applies to these implementations.
+Some implementations read aloud the ruby line first and then read the original line, which contains base characters.  Such implementations provide incomprehensible results.  Other implementations simply ignore ruby lines.  Subsection 3.3 applies to these implementations.
 
 * Requirements for Japanese Text Layout (W3C Working Group Note), available at https://www.w3.org/TR/jlreq/.
 * Rules for Simple Placement of Japanese Ruby (W3C First Public Working Draft), available at https://www.w3.org/TR/simple-ruby/.
