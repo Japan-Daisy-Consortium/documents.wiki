@@ -276,5 +276,6 @@ Ruby in PDF documents is represented as separate lines containing tiny character
 
 Some implementations read aloud the ruby line first and then read the original line, which contains base characters.  Such implementations provide incomprehensible results.  Other implementations simply ignore ruby lines.  Subsection 3.3 applies to these implementations.
 
+# References
 * Requirements for Japanese Text Layout (W3C Working Group Note), available at https://www.w3.org/TR/jlreq/.
 * Rules for Simple Placement of Japanese Ruby (W3C First Public Working Draft), available at https://www.w3.org/TR/simple-ruby/.
