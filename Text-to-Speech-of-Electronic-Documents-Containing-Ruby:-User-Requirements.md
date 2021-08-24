@@ -179,17 +179,18 @@ The option of reading aloud ruby only makes two ruby text chunks be read aloud w
 
 ### 3.3 Reading aloud base characters only
 
-This is a reading function that reads out only the parent character and not the ruby.
 
 In this option, base characters are read aloud but ruby is not.  For example, <ruby><rb>foo</rb><rt>bar</rt></ruby> is read aloud as "foo".
 
-### 1) In the case of furigana
+Note: This option does not necessarily ignore ruby.  Although text-to-speech engines mainly use base characters, they may also use ruby as a hint.
 
-It is up to the text-to-speech engine to determine whether or not the parent-character-first reading function produces correct results.
+### 1) Furigana
+
+The option of reading aloud base characters only may or may not provide good results, depending on text-to-speech engines.
 
 The Ministry of Internal Affairs and Communications' [Guidelines for producing e-books that support accessibility through text-to-speech](https://www.soumu.go.jp/main_content/000354698.pdf) (2015) states the following
 
-> The characters that can be read out loud by TTS software are currently limited to the JIS X 0208:1997 range, and almost half of the JIS characters are not read out loud.
+> The characters that can be read out loud by TTS engines are currently limited to JIS X 0208:1997.  CJK ideographic characters  half of the JIS characters are not read out loud.
 Almost half of the JIS characters are not available for reading out loud.
 
 There are many cases where words made up of kanji characters in JIS X 0208 cannot be read out loud correctly.
@@ -197,29 +198,29 @@ There are many cases where words made up of kanji characters in JIS X 0208 canno
 As more emphasis is placed on accessibility, and as text-to-speech engines are improved, it is expected that more and more words will be read out correctly. However, there are cases where the text-to-speech engine
 There are some cases where the reading cannot be identified (such as the aforementioned "Yamazaki").
 
-### 2) The case of gikun
+### 2) Gikun
 
 The parent-character priority reading results in a perfectly understandable result. However, since gikun is ignored, the author's intent is not completely conveyed.
 
 Inochi (life) is read out as "seimei".
 
-### 3) Difficult-to-read names of people and places
+### 3) Unusual names of people and places
 
 The parent-character priority reading often results in the wrong reading, but it is not confusing because it produces the same result for the first and subsequent readings.
 
 Genya Fushikawa will be read as "Genya Fushikawa", and the same reading will be used for names without ruby other than the first occurrence.
 
-### 4) Line spacing notes
+### 4) Interlinear notes
 
 The parent-character priority reading will result in a perfectly understandable result. However, since interline notes are ignored, the author's intent is not completely understood.
 
 If "Tokugawa Ieyasu" is written as "1543-1616, the last shogun of the Edo shogunate", only "Tokugawa Ieyasu" will be read out loud.
 
-### 5) Rubi to indicate the reading of the original text in language books, etc.
+### 5) Ruby to indicate the reading of a foreign phrase in language books
 
 Parenthetical priority reading is most appropriate when an appropriate natural language is identified and read out loud by a text-to-speech engine in that language. On the other hand, if the natural language fails to be identified or the text-to-speech engine for that language is not available, learning is hampered.
 
-### 6) Bilateral Ruby
+### 6) Double-sided ruby
 
 Parenthetical priority reading will ignore the two rubi and read the parenthetical. Since one of the rubi is often a frigana, the description in 1) applies. If the other ruby is a gikun, the description in 2) applies, and if it is a line-spacing note, the description in 4) applies.
 
