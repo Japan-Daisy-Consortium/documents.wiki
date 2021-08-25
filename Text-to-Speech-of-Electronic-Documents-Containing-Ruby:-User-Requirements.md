@@ -205,15 +205,17 @@ The option of reading aloud base characters only results in a perfectly understa
 
 ### 3) Unusual names of people and places
 
-The parent-character priority reading often results in the wrong reading, but it is not confusing because it produces the same result for the first and subsequent readings.
+The option of reading base characters only leads to incorrect results.  However, since every occurrence of a name is read aloud in the same way, users will not be confused.
 
-Genya Fushikawa will be read as "Genya Fushikawa", and the same reading will be used for names without ruby other than the first occurrence.
+Every occurrence <ruby><rb>不死川 玄弥</rb><rt>しなずがわ　げんや</rt></ruby> will always be incorrectly read aloud as ふしかわ げんや, regardless of the presence or absence of ruby.
 
-### 4) Interlinear notes
+###4) Interlinear notes
 
-Base character priority reading will result in a perfectly understandable result. However, since interline notes are ignored, the author's intent is not completely understood.
+The option of reading base characters only provides a perfectly understandable result. However, since interline notes are ignored, the author's intention is not conveyed well.
 
-If "Tokugawa Ieyasu" is written as "1543-1616, the last shogun of the Edo shogunate", only "Tokugawa Ieyasu" will be read out loud.
+<ruby><rb>徳川家康</rb><rt>1543-1616 江戸幕府最後の将軍</rt></ruby> (Tokugawa Yeyasu 1543-1616, the last shogun of the Edo shogunate), will be read aloud as とくがわいえやす(Tokugawa Yeyasu).
+
+
 
 ### 5) Ruby to indicate the reading of a foreign phrase in language books
 
