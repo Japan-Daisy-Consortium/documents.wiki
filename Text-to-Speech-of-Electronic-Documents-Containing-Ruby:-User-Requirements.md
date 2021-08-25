@@ -253,7 +253,7 @@ A single ruby element per compound word can be rendered as mono ruby or jukugo r
 
 ## 4.3 Markup for indicating furigana-added-for-enhanced-accessibility
 
-If it is clearly indicated in the markup furigana-added-for-enhanced-accessibility, it can be displayed for some readers who have difficulty with kanji, but not for other readers. It is thus necessary to standardize a markup mechanism.
+If furigana-added-for-enhanced-accessibility are distinguishable, it becomes possible to hide it from those readers who do not have difficulties with CJK ideographic characters. It is thus necessary to standardize a markup mechanism.
 
 ## 4.4 Markup for indicating ruby used as gikun or interlinear note
 
