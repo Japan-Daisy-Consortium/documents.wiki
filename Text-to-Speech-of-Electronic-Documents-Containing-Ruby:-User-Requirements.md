@@ -219,7 +219,12 @@ The option of reading base characters only provides a perfectly understandable r
 
 ### 5) Ruby to indicate the reading of a foreign phrase in language books
 
-Parenthetical priority reading is most appropriate when an appropriate natural language is identified and read out loud by a text-to-speech engine in that language. On the other hand, if the natural language fails to be identified or the text-to-speech engine for that language is not available, learning is hampered.
+The option of reading base characters only is most appropriate when
+natural languages are correctly identified and base characters are
+read aloud by a text-to-speech engine in that language.  On the other
+hand, if the natural language cannot be identified or the
+text-to-speech engine for that language is not available, the result
+is not understandable.
 
 ### 6) Double-sided ruby
 
