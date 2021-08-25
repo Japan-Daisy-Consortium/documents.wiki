@@ -186,17 +186,15 @@ Note: This option does not necessarily ignore ruby.  Although text-to-speech eng
 
 ### 1) Furigana
 
-The option of reading aloud base characters only may or may not provide good results, depending on text-to-speech engines.
 
-The Ministry of Internal Affairs and Communications' [Guidelines for producing e-books that support accessibility through text-to-speech](https://www.soumu.go.jp/main_content/000354698.pdf) (2015) states the following
+The following is a quote from ["Guidelines for creating accessible e-books for text-to-speech (2015)"](https://www.soumu.go.jp/main_content/000354698.pdf) from the Ministry of Internal Affairs and Communications.
 
-> The characters that can be read out loud by TTS engines are currently limited to JIS X 0208:1997.  CJK ideographic characters  half of the JIS characters are not read out loud.
-Almost half of the JIS characters are not available for reading out loud.
+> The characters that can be read out aloud by TTS engines are currently limited to JIS X 0208:1997.  Half of the JIS CJK ideographic characters cannot be read aloud.
 
-There are many cases where words made up of kanji characters in JIS X 0208 cannot be read out loud correctly.
+Furthermore, compound words made up from CJK ideographic characters in JIS X 0208 are sometimes read aloud incorrectly.
 
-As more emphasis is placed on accessibility, and as text-to-speech engines are improved, it is expected that more and more words will be read out correctly. However, there are cases where the text-to-speech engine
-There are some cases where the reading cannot be identified (such as the aforementioned "Yamazaki").
+As the importance of accessibility is well recognized and text-to-speech engines are improved, more and more words will be read aloud correctly. However, there are some words, such as the aforementioned "Yamazaki," that cannot be read out correctly by text-to-speech engines and even native Japanese speakers.
+
 
 ### 2) Gikun
 
