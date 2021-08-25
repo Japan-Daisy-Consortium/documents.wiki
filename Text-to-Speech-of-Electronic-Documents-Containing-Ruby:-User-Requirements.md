@@ -234,8 +234,8 @@ characters, full-size kana characters や、ゆ、よ、and つ
 are used in ruby.
 
 However, since full-size kana characters are pronounced differently
-from small kana, ruby containing full-size kana cannot be correctly 
-read aloud.
+from small kana, ruby containing full-size kana is 
+read aloud differently.
 
 CSS has a mechanism for overcoming this problem.  Value
 'full-size-kana' of the text-transform property as specified in CSS
@@ -244,10 +244,12 @@ possible to use small kana in ruby markup while rendering ruby using
 full-size kana.  Text-to-speech engines can provide correct results
 even when ruby is read aloud.
 
-## 4.2 Whether to use a single ruby element per idiom
-It has been argued that it is better to create one ruby element for the entire idiom, rather than one ruby element for each parent character, even when applying monorubi to an idiom. In other words, if the two parent letters of "life" are assigned "sei" and "mei" as monorubi, then instead of creating a separate ruby element for each of sei and mei, only one ruby element should be created.
+## 4.2 A single ruby element or multiple ruby elements per compound word
 
-The advantage of having a single ruby element for the entire idiom is that you can use CSS to control whether the layout should be monorubi or idiomatic ruby. It is also pointed out that it is easy to create a table of correspondences between idioms and rubrics when rubrics are used for reading out loud.
+It has been argued that, even in the case of mono ruby, creating a single ruby element per compound word is better than creating a ruby element for each base character in a compound word.  For example, to attach mono ruby to 生命, create a single ruby element and two rt elements: one for 生 and another for 命 rather than creating two ruby elements.
+
+A single ruby element per compound word can be rendered as mono ruby or jukugo ruby by CSS.  Moreover, it is also easy for the text-to-speech engine to maintain a correspondence table between base characters and ruby.
+
 
 ## 4.3 Markup for indicating furigana-added-for-enhanced-accessibility
 
