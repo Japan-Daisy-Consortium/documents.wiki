@@ -275,7 +275,7 @@ PLS is a powerful mechanism for the text-to-speech of unusual names of people an
 
 # 6. Use of Ruby for Automatic Braille Translation
 
-Conversion of HTML documents and EPUB publications as braille is
+Conversion of HTML documents and EPUB publications to braille is
 expected to become important in the near future.
 
 Japanese braille does not have CJK ideographic characters and does not
@@ -291,11 +291,11 @@ the long vowel character.
 
 Natural language processing is required for handling these differences
 in the conversion to braille.  But, unlike in the case of
-text-to-speech, accents are not relevant.
+text-to-speech, intonation is not relevant.
 
-When generating Braille, the problem is how to convert CJK idegraphic characters into Braille. If the reading cannot be determined, it cannot be converted into correct Braille. As in the case of speechreading, ruby can be used to determine the reading, and PLS and SSML are available as alternatives.
+To convert  HTML or EPUB to braille,  it is crucial to choose the correct reading of each CJK ideographic character.  If an incorrect reading is chosen, the generated braille becomes incorrect.  As in the case of text-to-speech, ruby provides useful hints while SSML and PLS are good alternatives.
 
-For furigana and difficult-to-read names of people and places, it is advantageous to use Braille for the parent characters in order to perform natural language processing correctly, and it is advantageous to use Braille for rubi in order to avoid misreading kanji notation. It is also possible to use both parent characters and ruby.
+For furigana and unusual names of people and places, natural language processing will work better when CJK ideographic characters are used as a basis, while correct reading will be chosen when ruby is used as a basis.   It is even possible to use both parent characters and ruby.
 
 # 7. Document formats other than HTML and EPUB
 
