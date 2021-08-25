@@ -186,6 +186,7 @@ Note: This option does not necessarily ignore ruby.  Although text-to-speech eng
 
 ### 1) Furigana
 
+The option of reading aloud base characters only may or may not provide good results, depending on text-to-speech engines.
 
 The following is a quote from ["Guidelines for creating accessible e-books for text-to-speech (2015)"](https://www.soumu.go.jp/main_content/000354698.pdf) from the Ministry of Internal Affairs and Communications.
 
@@ -198,9 +199,9 @@ As the importance of accessibility is well recognized and text-to-speech engines
 
 ### 2) Gikun
 
-The parent-character priority reading results in a perfectly understandable result. However, since gikun is ignored, the author's intent is not completely conveyed.
+The option of reading aloud base characters only results in a perfectly understandable result. However, since gikun is ignored, the author's intent is not completely conveyed.
 
-Inochi (life) is read out as "seimei".
+<ruby><rb>生命</rb><rt>いのち</rt></ruby> is read out as "seimei".
 
 ### 3) Unusual names of people and places
 
@@ -210,7 +211,7 @@ Genya Fushikawa will be read as "Genya Fushikawa", and the same reading will be 
 
 ### 4) Interlinear notes
 
-The parent-character priority reading will result in a perfectly understandable result. However, since interline notes are ignored, the author's intent is not completely understood.
+Base character priority reading will result in a perfectly understandable result. However, since interline notes are ignored, the author's intent is not completely understood.
 
 If "Tokugawa Ieyasu" is written as "1543-1616, the last shogun of the Edo shogunate", only "Tokugawa Ieyasu" will be read out loud.
 
@@ -222,7 +223,7 @@ Parenthetical priority reading is most appropriate when an appropriate natural l
 
 Parenthetical priority reading will ignore the two rubi and read the parenthetical. Since one of the rubi is often a frigana, the description in 1) applies. If the other ruby is a gikun, the description in 2) applies, and if it is a line-spacing note, the description in 4) applies.
 
-# 4. Miscellaneous issues about ruby markup
+# 4. Miscellaneous issues around ruby markup
 
 ## 4.1 Conversion from small kana characters to full-size kana characters
 
