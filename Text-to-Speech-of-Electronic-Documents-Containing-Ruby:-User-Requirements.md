@@ -223,7 +223,7 @@ Parenthetical priority reading is most appropriate when an appropriate natural l
 
 ### 6) Double-sided ruby
 
-Parenthetical priority reading will ignore the two rubi and read the parenthetical. Since one of the rubi is often a frigana, the description in 1) applies. If the other ruby is a gikun, the description in 2) applies, and if it is a line-spacing note, the description in 4) applies.
+The option of reading base characters only will ignore the two ruby text chunks and read the base characters.  When one of the ruby text chunks is furigana, the description in 1) applies. If the other is a gikun, the description in 2) applies, and if it is an interlinear note, the description in 4) applies.
 
 # 4. Miscellaneous issues around ruby markup
 
