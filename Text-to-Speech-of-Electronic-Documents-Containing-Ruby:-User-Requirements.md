@@ -194,7 +194,7 @@ The following is a quote from ["Guidelines for creating accessible e-books for t
 
 Furthermore, compound words made up from CJK ideographic characters in JIS X 0208 are sometimes read aloud incorrectly.
 
-As the importance of accessibility is well recognized and text-to-speech engines are improved, more and more words will be read aloud correctly. However, there are some words, such as the aforementioned "Yamazaki," that cannot be read out correctly by text-to-speech engines and even native Japanese speakers.
+As the importance of accessibility is well recognized and text-to-speech engines are improved, more and more words will be read aloud correctly. However, there are some words, such as the aforementioned "Yamazaki," that cannot be read aloud correctly by text-to-speech engines and even native Japanese speakers.
 
 
 ### 2) Gikun
