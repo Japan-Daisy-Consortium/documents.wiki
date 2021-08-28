@@ -209,7 +209,7 @@ The option of reading base characters only leads to incorrect results.  However,
 
 Every occurrence <ruby><rb>不死川 玄弥</rb><rt>しなずがわ　げんや</rt></ruby> will always be incorrectly read aloud as ふしかわ げんや, regardless of the presence or absence of ruby.
 
-###4) Interlinear notes
+### 4) Interlinear notes
 
 The option of reading base characters only provides a perfectly understandable result. However, since interline notes are ignored, the author's intention is not conveyed well.
 
