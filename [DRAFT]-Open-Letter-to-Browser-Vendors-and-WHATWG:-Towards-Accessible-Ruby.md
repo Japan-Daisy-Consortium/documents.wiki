@@ -30,6 +30,7 @@ Some dyslexic people cannot separate base characters and ruby.  Thus, a base cha
 
 To overcome this problem, it is important to widen the gap between base characters and ruby.  But this is not possible in most browsers except FireFox.  The use of a different colour for ruby is also helpful and is fortunately supported by most browsers.
 
+## 4) Textual fallback
 
 
 
