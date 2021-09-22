@@ -8,7 +8,7 @@ The purpose of introducing ruby to the Japanese language was probably to help th
 
 Making ruby accessible is a challenge.  It is necessary to improve browser implementations, and it is also necessary to improve HTML documents and CSS stylesheets.
 
-We believe that CSS Ruby of W3C will play a critical role in making ruby accessible.  In particular, it will help dyslexic people.  We also believe that some features of W3C HTML Ruby not present in WHATWG HTML are crucial for making ruby accessible.  The Japan DAISY Consortium cordially requests browser vendors and WHATWG to study accessibility problems around ruby.  
+We believe that CSS of W3C will play a critical role in making ruby accessible.  In particular, it will help dyslexic people.  We also believe that some features of W3C HTML Ruby not present in WHATWG HTML are crucial for making ruby accessible.  The Japan DAISY Consortium cordially requests browser vendors and WHATWG to study accessibility problems around ruby.  
 These problems have been sadly overlooked, as we see it.
 
 # Current status of ruby accessibility
