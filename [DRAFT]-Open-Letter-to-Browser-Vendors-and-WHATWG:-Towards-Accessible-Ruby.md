@@ -10,19 +10,19 @@ The purpose of introducing ruby to the Japanese language was probably to help th
 Making ruby accessible is a challenge.  It is necessary to improve browser implementations, and it is also necessary to improve HTML documents and CSS stylesheets.
 
 We believe that CSS of W3C will play a critical role in making ruby accessible.  In particular, it will help dyslexic people.  We also believe that some features of W3C HTML Ruby not present in WHATWG HTML are crucial for making ruby accessible.  The Japan DAISY Consortium cordially requests browser vendors and WHATWG to study accessibility problems around ruby.  
-These problems have been sadly overlooked, as we see it.
+These problems have been sadly overlooked, as we see them.
 
 # Current status of ruby accessibility
 
 ## 1) T2S
 
-T2S does not work well for documents containing ruby.  We have created [a wiki page](https://github.com/Japan-Daisy-Consortium/documents/wiki/Text-to-Speech-of-Electronic-Documents-Containing-Ruby:-User-Requirements) about this problem and hope to create a W3C note from it.
+T2S does not work well for documents containing ruby.  We have created [a lengthy wiki page](https://github.com/Japan-Daisy-Consortium/documents/wiki/Text-to-Speech-of-Electronic-Documents-Containing-Ruby:-User-Requirements) about this problem and hope to create a W3C note from it.
 
-This wiki (and thus the intended note) is restricted to user requirements and thus fails short of pointing out issues in current implementations.  Here we would like to point out that generation of accessibility trees require special treatment of ruby.  Simply stripping tags representing ruby while keeping text leads to double reading of base and ruby, which is very annoying and, in the worst case, completely misleading.
+That wiki is restricted to user requirements and thus fails short of pointing out issues in current implementations.  Here we would like to point out that generation of accessibility trees require special treatment of ruby.  Simply stripping tags representing ruby while keeping text leads to double reading of base and ruby, which is very annoying and, in the worst case, completely misleading.
 
 ## 2) Low vision
 
-Ruby is much smaller than normal text.  It is thus difficult for low-vision people to read.  A traditional remedy is to convert smaller characters to similar-but-different characters.  But IT technology allows other possibilities.  It is certainly possible to change the font size of ruby depending on user preferences.  Furthermore, recent research reveals that ruby should be long in height and short in width.
+Ruby is much smaller than normal text.  It is thus difficult for low-vision people to read.  A traditional remedy is to convert smaller characters to similar-but-different characters.  (Note: see text-transform of CSS Text.)   But IT technology allows other possibilities.  It is certainly possible to change the font size of ruby depending on user preferences.  Furthermore, recent research reveals that ruby should be long in height and short in width.
 
 ## 3) Dyslexia
 
