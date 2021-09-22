@@ -1,5 +1,6 @@
 Japan DAISY Consortium
 
+2021-09-XX
 ***
 
 The Japan DAISY Consortium has promoted DAISY textbooks for those Japanese students who have print disabilities.  We have always provided organizational and technical support to those who create DAISY textbooks in Japan.  We are thus practical rather than religious or political.
