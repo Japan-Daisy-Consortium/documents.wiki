@@ -31,7 +31,7 @@ To overcome this problem, it is important to widen the gap between base characte
 
 ## 4) Textual fallback
 
-Although visual rendering of ruby is expected to put the ruby in parallel to the base, the textual or linear fallback of ruby is often required.  Such fallback is used for metadata, user interface components, and so forth.  When mono ruby is attached to a sequence of base characters, it is unfortunately too common to see ruby after each base character.  Such awkward fallback appears to be caused by inappropriate markup.
+Although visual rendering of ruby is expected to put the ruby in parallel to the base, the textual or linear fallback of ruby is often required.  Such fallback is used for metadata, user interface components (see [an EPUB issue](https://github.com/w3c/epub-specs/issues/1793)), and so forth.  When mono ruby is attached to a sequence of base characters, it is unfortunately too common to see ruby after each base character.  Such awkward fallback appears to be caused by inappropriate markup.
 
 
 
