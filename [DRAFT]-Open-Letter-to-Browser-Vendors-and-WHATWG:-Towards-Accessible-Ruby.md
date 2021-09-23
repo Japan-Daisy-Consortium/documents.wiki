@@ -18,7 +18,7 @@ These problems have been sadly overlooked, as we see them.
 
 T2S does not work well for documents containing ruby.  We have created [a lengthy wiki page](https://github.com/Japan-Daisy-Consortium/documents/wiki/Text-to-Speech-of-Electronic-Documents-Containing-Ruby:-User-Requirements) about this problem and hope to create a W3C note from it.
 
-That wiki is restricted to user requirements and thus fails short of pointing out issues in current implementations.  Here we would like to point out that generation of accessibility trees require special treatment of ruby.  Simply stripping tags representing ruby while keeping text leads to double reading of base and ruby, which is very annoying and, in the worst case, completely misleading.
+That wiki is restricted to user requirements and thus does not consider possible enhancements to current implementations.  Here we would like to point out that the generation of accessibility trees requires special treatment of ruby.  Simply stripping tags representing ruby while keeping text leads to double reading of base and ruby, which is very annoying and, in the worst case, completely misleading.
 
 ## 2) Low vision
 
