@@ -9,7 +9,7 @@ The purpose of introducing ruby to the Japanese language was probably to help th
 
 Making ruby accessible is a challenge.  It is necessary to improve browser implementations, and it is also necessary to improve HTML documents and CSS stylesheets.
 
-We believe that CSS of W3C will play a critical role in making ruby accessible.  We also believe that some features of W3C HTML Ruby not present in WHATWG HTML are crucial for making ruby accessible.  The Japan DAISY Consortium cordially requests browser vendors and WHATWG to study accessibility problems around ruby.  These problems have been sadly overlooked, as we see them.
+We believe that CSS of W3C will play a critical role in making ruby accessible.  We also believe that some features of W3C HTML Ruby not present in WHATWG HTML are crucial for making ruby accessible.  The Japan DAISY Consortium cordially requests browser vendors, W3C, and WHATWG to study accessibility problems around ruby.  These problems have been sadly overlooked, as we see them.
 
 # Current status of ruby accessibility
 
@@ -21,17 +21,17 @@ That wiki is restricted to user requirements and thus does not consider possible
 
 ## 2) Low vision
 
-Ruby is much smaller than normal text.  It is thus difficult for low-vision people to read.  A traditional remedy is to convert smaller characters to similar-but-different characters.  (Note: see text-transform of CSS Text.)   But IT technology allows other possibilities.  It is certainly possible to change the font size of ruby depending on user preferences.  Furthermore, recent research reveals that ruby should be long in height and short in width.
+Ruby is much smaller than normal text.  It is thus difficult for low-vision people to read.  A traditional remedy is to convert smaller characters (e.g., っ U+3063) to similar-but-larger characters (e.g., つ U+3064).  But IT technology allows other possibilities.  It is certainly possible to change the font size of ruby depending on user preferences.  Prof. Nakano of Keio University reported that low-vision students prefer ruby long in height and short in width.
 
 ## 3) Dyslexia
 
 Some dyslexic people cannot separate base characters and ruby.  Thus, a base character with associated ruby looks like an unknown character having a strange radical to them.
 
-To overcome this problem, it is important to widen the gap between base characters and ruby.  But this is not possible in most browsers except FireFox.  The use of a different colour for ruby is also helpful and is fortunately supported by most browsers.
+To overcome this problem, it is important to widen the gap between base characters and ruby.  But this is not possible in most browsers except FireFox.  The use of a different color for ruby is also helpful and is fortunately supported by most browsers.
 
 ## 4) Textual fallback
 
-Although visual rendering of ruby is expected to put the ruby in parallel to the base, the textual or linear fallback of ruby is often required.  Such fallback is used for metadata, user interface components (see [an EPUB issue](https://github.com/w3c/epub-specs/issues/1793)), and so forth.  When mono ruby is attached to a sequence of base characters, it is unfortunately too common to see ruby after each base character.  Such awkward fallback appears to be caused by inappropriate markup.
+Although visual rendering of ruby is expected to put the ruby in parallel to the base, the textual or linear fallback of ruby is often required.  Such fallback is used for metadata, user interface components (see [an EPUB issue](https://github.com/w3c/epub-specs/issues/1793)), and so forth.  When mono ruby is attached to a sequence of base characters, it is unfortunately too common to see ruby after each base character (e.g., 東とう京きょう).  This result is awkward but is a natural consequence of the inappropriate markup (e.g., `<ruby>東<rt>とう</rt>京<rt>きょう</rt></ruby>`).
 
 
 
