@@ -23,7 +23,7 @@ Ideally, each base-ruby pair should be clearly represented in the accessibility 
 
 ## 2) Low vision
 
-Ruby is much smaller than normal text.  It is thus difficult for low-vision people to read.  A traditional remedy is to convert smaller characters (e.g., っ U+3063) to similar-but-larger characters (e.g., つ U+3064).  But IT technology allows other possibilities.  It is certainly possible to change the font size of ruby depending on user preferences.  Prof. Nakano of Keio University reported that low-vision students prefer ruby long in height and short in width.
+Ruby is much smaller than normal text.  It is thus difficult for low-vision people to read.  A traditional remedy is to convert smaller characters (e.g., っ U+3063) to similar-but-larger characters (e.g., つ U+3064).  But IT technology allows other possibilities.  It is certainly possible to change the font size of ruby depending on user preferences.  Prof. Nakano of Keio University reported that low-vision students prefer ruby long in height.
 
 ## 3) Dyslexia
 
