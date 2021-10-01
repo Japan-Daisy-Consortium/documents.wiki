@@ -252,7 +252,7 @@ even when ruby is read aloud.
 
 ## 4.2 A single ruby element or multiple ruby elements per compound word
 
-It has been argued that, even in the case of mono ruby, creating a single ruby element per compound word is better than creating a ruby element for each base character in a compound word.  For example, to attach mono ruby to 生命, create a single ruby element and two rt elements: one for 生 and another for 命 rather than creating two ruby elements.
+Okayama-san of Hitach has argued that, even in the case of mono ruby, creating a single ruby element per compound word is better than creating a ruby element for each base character in a compound word.  For example, to attach mono ruby to 生命, he recommends a single ruby element and two rt elements: one for 生 and another for 命 rather than creating two ruby elements.
 
 A single ruby element per compound word can be rendered as mono ruby or jukugo ruby by CSS.  Moreover, it is also easy for the text-to-speech engine to maintain a correspondence table between base characters and ruby.
 
