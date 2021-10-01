@@ -15,9 +15,11 @@ We believe that CSS of W3C will play a critical role in making ruby accessible. 
 
 ## 1) T2S
 
-T2S does not work well for documents containing ruby.  We have created [a wiki page](https://github.com/Japan-Daisy-Consortium/documents/wiki/Text-to-Speech-of-Electronic-Documents-Containing-Ruby:-User-Requirements) about this problem and hope to create a W3C note from it.
+As of 2021, T2S does not work for documents containing ruby.  We created [a wiki page](https://github.com/Japan-Daisy-Consortium/documents/wiki/Text-to-Speech-of-Electronic-Documents-Containing-Ruby:-User-Requirements) about this problem and hope to create a W3C note from it.
 
 That wiki is restricted to user requirements and thus does not consider possible enhancements to current implementations.  Here we would like to point out that the generation of accessibility trees requires special treatment of ruby.  Simply stripping tags representing ruby while keeping text leads to double reading of base and ruby, which is very annoying and, in the worst case, completely misleading.
+
+Ideally, each base-ruby pair should be clearly represented in the accessibility tree or DOM tree.  It then becomes easier to use both the base and ruby to choose the most appropriate phonetics.
 
 ## 2) Low vision
 
@@ -33,7 +35,7 @@ To overcome this problem, it is important to widen the gap between base characte
 
 Although visual rendering of ruby is expected to put the ruby in parallel to the base, the textual or linear fallback of ruby is often required.  Such fallback is used for metadata, user interface components (see [an EPUB issue](https://github.com/w3c/epub-specs/issues/1793)), and so forth.  When mono ruby is attached to a sequence of base characters, it is unfortunately too common to see ruby after each base character (e.g., 東とう京きょう).  This result is awkward but is a natural consequence of the inappropriate markup (e.g., `<ruby>東<rt>とう</rt>京<rt>きょう</rt></ruby>`).
 
-## 5) Identifying ruby base for assistive technologies
+## 5) Convertion to braille
 
 
 
