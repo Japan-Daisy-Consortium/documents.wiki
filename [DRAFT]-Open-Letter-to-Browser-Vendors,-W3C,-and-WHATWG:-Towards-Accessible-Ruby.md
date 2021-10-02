@@ -37,7 +37,10 @@ Although visual rendering of ruby is expected to put the ruby in parallel to the
 
 ## 5) Attaching ruby to some but not all of the CJK ideographic characters in a compound word
 
-Consider a compound word 頸動脈, where 頸 is difficult but the others are easy.  Attaching ruby to this character only is a sensible option.  
+Consider a compound word 頸動脈, where 頸 is difficult but the others are easy.  Attaching ruby to this character only is a sensible option.  It is important to wrap the entire world by an HTML ruby element.  But 
+
+     ` <p><ruby>頸<rt>けい</rt>動<rt/>脈<rt/></ruby>`
+      `<p><ruby><rb>頸</rb><rt>けい</rt><rb>動</rb><rt/><rb>脈</rb><rt/></ruby>`
 
 ## 6) Conversion to braille
 
