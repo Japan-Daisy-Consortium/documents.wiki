@@ -35,7 +35,11 @@ To overcome this problem, it is important to widen the gap between base characte
 
 Although visual rendering of ruby is expected to put the ruby in parallel to the base, the textual or linear fallback of ruby is often required.  Such fallback is used for metadata, user interface components (see [an EPUB issue](https://github.com/w3c/epub-specs/issues/1793)), and so forth.  When mono ruby is attached to a sequence of base characters, it is unfortunately too common to see ruby after each base character (e.g., 東とう京きょう).  Such awkward result is a natural consequence of the inappropriate markup (e.g., `<ruby>東<rt>とう</rt>京<rt>きょう</rt></ruby>`).
 
-## 5) Conversion to braille
+## 5) Attaching ruby to some but not all of the CJK ideographic characters in a compound word
+
+Consider a compound word 頸動脈, where 頸 is difficult but the others are easy.  Attaching ruby to this character only is a sensible option.  
+
+## 6) Conversion to braille
 
 
 
