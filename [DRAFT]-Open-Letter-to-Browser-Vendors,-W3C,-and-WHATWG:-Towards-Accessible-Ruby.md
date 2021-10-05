@@ -23,7 +23,7 @@ As of 2021, T2S does not work well for documents containing ruby.  We created [a
 
 That page is restricted to user requirements and thus does not consider possible enhancements to current implementations.  Here we would like to point out that the generation of accessibility trees requires special treatment of ruby.  Simply stripping tags representing ruby while keeping text leads to double reading of base and ruby, which is very annoying and, in the worst case, completely misleading.
 
-Ideally, each base-ruby pair should be clearly represented in the accessibility tree or DOM tree.  It then becomes easier to use both the base and ruby to choose the most appropriate phonetics.  There should also be some way for authors to indicate if the ruby is used for phonetic annotations (and therefore should be used as the basis of T2S, in place of the base text), or as supplemental information (in which case both should be read), as heuristics cannot reliably determine that.
+Ideally, each base-ruby pair should be clearly represented in the accessibility tree or DOM tree.  It then becomes easier to use both the base and ruby to choose the most appropriate phonetics.  There should also be some way for authors to indicate if the ruby is used for phonetic annotations (in which case reading both is inappropriate), or as supplemental information (in which case both should be read), as heuristics cannot reliably determine that.
 
 ## 2) Dyslexia
 
