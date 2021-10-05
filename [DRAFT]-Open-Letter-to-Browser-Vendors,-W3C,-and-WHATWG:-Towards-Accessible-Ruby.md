@@ -41,7 +41,7 @@ It is also possible to change the font size of ruby depending on user preference
 
 ## 4) Textual fallback
 
-Although visual rendering of ruby is expected to put the ruby in parallel to the base, the textual or linear fallback of ruby is often required.  Such fallback is used for metadata, user interface components (see [an EPUB issue](https://github.com/w3c/epub-specs/issues/1793)), and so forth.  When mono ruby is attached to a sequence of base characters, it is unfortunately too common to see ruby after each base character (e.g., 東とう京きょう), rather than combined after the compund word (e.g., 東京とうきょう).  Such awkward results are a natural consequence of the inappropriate structure of WHATWG ruby markup (e.g., `<ruby>東<rt>とう</rt>京<rt>きょう</rt></ruby>`), a problem W3C ruby markup extensions address.
+Although visual rendering of ruby is expected to put the ruby in parallel to the base, the textual or linear fallback of ruby is often required.  Such fallback is used for metadata, user interface components (see [an EPUB issue](https://github.com/w3c/epub-specs/issues/1793)), and so forth.  When mono ruby is attached to a sequence of base characters, it is unfortunately too common to see ruby after each base character (e.g., 東とう京きょう), rather than combined after the compound word (e.g., 東京とうきょう).  Such awkward results are a natural consequence of the inappropriate structure of WHATWG ruby markup (e.g., `<ruby>東<rt>とう</rt>京<rt>きょう</rt></ruby>`), a problem W3C ruby markup extensions address.
 
 ## 5) Switching of rendering style
 
