@@ -139,7 +139,7 @@ In this option, ruby is read aloud but base characters are not.  For example, <r
 
 ## 1) Furigana
 
-The option of reading aloud ruby only typically provides not-incorrect-but-unnatural results. In addition, it sometimes causes mistakes in deciding whether へ should be read aloud as え (/e/) or へ (/he/) and whether は should be read aloud as わ (/wa/) or は (/ha/).  This is because the morphological analysis does not work properly and pronunciation dictionaries for compound words cannot be used, as kana characters are used instead of CJK ideographic characters.
+The option of reading aloud ruby only provides not-incorrect-but-unnatural results usually. In some cases, it causes mistakes in deciding whether へ should be read aloud as え (/e/) or へ (/he/) and whether は should be read aloud as わ (/wa/) or は (/ha/).  This is because the morphological analysis does not work properly and pronunciation dictionaries for compound words cannot be used, as kana characters are used instead of CJK ideographic characters.　As an example, consider 今後は<ruby><rb>発展</rb><rt>はってん</rt></ruby>.  T2S of 今後は発展 typically works fine but that of 今後ははってん does not.  The first occurrence of は should be read aloud as わ (/wa/) but is mistakenly read aloud as は (/ha/).
 
 Even when this option is used, it might be wise to ignore furigana-added-for-enhanced-accessibility but rely on base characters.
 
