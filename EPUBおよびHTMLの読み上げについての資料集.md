@@ -1,4 +1,4 @@
-# ルビの読み上げに関連する情報
+# ルビの読み上げ
 
 [日本DAISYコンソーシアムからブラウザベンダ、W3C, WHATWGに送った公開書簡](https://www.normanet.ne.jp/~jdc/tech/index.html#openLetter)
 
