@@ -56,3 +56,5 @@ https://www.amazon.co.jp/gp/help/customer/display.html?nodeId=GPJMQMFGZCDH5NRF
 
 Kobo本社の人に問い合わせたところ読み上げは現状ではサポートしていないという回答だったが、日本のkoboでは読み上げが出来る。 
 
+## hontoの読み上げの現状
+
