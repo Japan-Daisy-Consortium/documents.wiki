@@ -14,13 +14,15 @@ DRM inside社のセミナーで用いた資料。アクセシビリティのた�
 
 # 読み上げ可能なEPUBであることの明示方法
 
-## プログラムが扱いやすい方法(accessModeSufficient)
+## プログラムが扱いやすい方法(accessModeSufficient, EPUB内部とONIX)
 
-[EPUB Accessibility Techniques 1.1](https://www.w3.org/TR/epub-a11y-tech-11/)に規定されている
++ JIS X 23761(EPUBアクセシビリティ - EPUB出版物の適合性と発見性の要件)に規定されている
++ [EPUB Accessibility Techniques 1.1](https://www.w3.org/TR/epub-a11y-tech-11/)に詳細な説明がある
 
-## 人間が読みやすい方法(accessibilitySummary)
+## 人間が読みやすい方法(accessibilitySummary, EPUB内部とONIX)
 
-[Accessibility Summary Authoring Guidelines for EPUB Publications [Draft Community Group Report]](https://www.w3.org/standards/types#reports)に説明されているもの
++ JIS X 23761(EPUBアクセシビリティ - EPUB出版物の適合性と発見性の要件)に規定されている
++ [Accessibility Summary Authoring Guidelines for EPUB Publications [Draft Community Group Report]](https://www.w3.org/standards/types#reports)に詳細な説明がある
 
 # ルビの読み上げ
 
