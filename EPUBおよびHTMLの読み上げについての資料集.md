@@ -1,11 +1,3 @@
-# ルビの読み上げ
-
-* [日本DAISYコンソーシアムからブラウザベンダ、W3C, WHATWGに送った公開書簡](https://www.normanet.ne.jp/~jdc/tech/index.html#openLetter)
-
-* W3Cノート["Text to Speech of Electronic Documents Containing Ruby: User Requirements"
-(W3C Editor's Draft)](https://www.w3.org/standards/types#ED) DAISYコンソーシアムとして日本DAISYコンソーシアム技術委員会委員長の村田が作成
-
-* 報道記事[Webのルビ仕様にはアクセシビリティを阻害している面がある。「日本DAISYコンソーシアム」が改善を求めてブラウザベンダ、WHATWG、W3Cらに公開書簡](https://www.publickey1.jp/blog/21/webdaisywhatwgw3c.html)
 
 # DRMとアクセシビリティ
 
@@ -16,29 +8,26 @@
 DRM inside社のセミナーで用いた資料。アクセシビリティのためになぜLCPが役立つかを説明したもの。
 
 * LCPの国際規格化状況
-    + 概論: ISO/IEC TS 23078-1:2020
-Information technology — Specification of DRM technology for digital publications — Part 1: Overview of copyright protection technologies in use in the publishing industry(現状は技術仕様だが国際規格化を予定）
-    + LCP: ISO/IEC TS 23078-2:2020
-Information technology — Specification of DRM technology for digital publications — Part 2: User key-based protection(現状は技術仕様だが国際規格化を予定)
-    + 韓国提案DRM: ISO/IEC TS 23078-3:2021
-Information technology — Specification of DRM technology for digital publications — Part 3: Device key-based protection(現状は技術仕様だが国際規格化を予定)
+    + 概論: ISO/IEC TS 23078-1:2020 デジタル出版のためのDRM — 第1部: 出版業界における権利保護技術の概要(現状は技術仕様だが国際規格化を予定）
+    + LCP: ISO/IEC TS 23078-2:2020 デジタル出版のためのDRM — 第2部: ユーザごとの鍵に基づく権利保護 (現状は技術仕様だが国際規格化を予定)
+    + 韓国提案DRM: ISO/IEC TS 23078-3:2021 デジタル出版のためのDRM — 第3部:　デバイスごとの鍵に基づく権利保護(現状は技術仕様だが国際規格化を予定)
 
 # 読み上げ可能なEPUBであることの明示方法
 
 ## [EPUB Accessibility Techniques 1.1](https://www.w3.org/TR/epub-a11y-tech-11/)に従った機械可読な方法
 
 
-	<meta
-        property="schema:accessModeSufficient">
-       textual
-    </meta>
-
 ## [Accessibility Summary Authoring Guidelines for EPUB Publications [Draft Community Group Report]](https://www.w3.org/standards/types#reports)に従った人間可読な方法
 
-	<meta
-        property="schema:accessibilitySummary">
-    This title is screen reader friendly and it will be accessible to a person using text-to-speech or refreshable braille.
-    </meta>
+
+# ルビの読み上げ
+
+* [日本DAISYコンソーシアムからブラウザベンダ、W3C, WHATWGに送った公開書簡](https://www.normanet.ne.jp/~jdc/tech/index.html#openLetter)
+
+* W3Cノート["Text to Speech of Electronic Documents Containing Ruby: User Requirements"
+(W3C Editor's Draft)](https://www.w3.org/standards/types#ED) DAISYコンソーシアムとして日本DAISYコンソーシアム技術委員会委員長の村田が作成
+
+* 報道記事[Webのルビ仕様にはアクセシビリティを阻害している面がある。「日本DAISYコンソーシアム」が改善を求めてブラウザベンダ、WHATWG、W3Cらに公開書簡](https://www.publickey1.jp/blog/21/webdaisywhatwgw3c.html)
 
 # 読み上げ実装状況についての調査
 ## Amazonの読み上げの現状 
