@@ -5,7 +5,7 @@
 > デジタル著作権管理（DRM）によってアクセシビリティ機能を妨げないことを保証すること。
 
 * [LCP: アクセシビリティと 両立する著作権保護DRM](https://www.slideshare.net/MURATAMakoto/lcp-drm-85758396)
-DRM inside社のセミナーで用いた資料。アクセシビリティのためになぜLCPが役立つかを説明したもの。
+アクセシビリティのためになぜLCPが役立つかを説明したもの。DRM inside社のセミナーで用いた資料。
 
 * LCPの国際規格化状況
     + ISO/IEC TS 23078-1:2020 デジタル出版のためのDRM — 第1部: 出版業界における権利保護技術の概要(現状は技術仕様だが国際規格化を予定）
@@ -17,11 +17,13 @@ DRM inside社のセミナーで用いた資料。アクセシビリティのた�
 ## プログラムが扱いやすい方法(accessModeSufficient, EPUB内部とONIX)
 
 + JIS X 23761(EPUBアクセシビリティ - EPUB出版物の適合性と発見性の要件)に規定されている
++ ONIXでは[List: 81](https://ns.editeur.org/onix/en/81); Code: 10と[List: 196](https://ns.editeur.org/onix/en/196); Code: 10を併用する
 + [EPUB Accessibility Techniques 1.1](https://www.w3.org/TR/epub-a11y-tech-11/)に詳細な説明がある
 
 ## 人間が読みやすい方法(accessibilitySummary, EPUB内部とONIX)
 
 + JIS X 23761(EPUBアクセシビリティ - EPUB出版物の適合性と発見性の要件)に規定されている
++ ONIXでは[List: 196](https://ns.editeur.org/onix/en/196); Code: 00: Accessibility Summaryを用いる
 + [Accessibility Summary Authoring Guidelines for EPUB Publications [Draft Community Group Report]](https://www.w3.org/standards/types#reports)に詳細な説明がある
 
 # ルビの読み上げ
