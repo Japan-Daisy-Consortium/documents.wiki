@@ -28,7 +28,7 @@
 
 + JIS X 23761(EPUBアクセシビリティ - EPUB出版物の適合性と発見性の要件)に規定されている
 + ONIXでは[List: 196](https://ns.editeur.org/onix/en/196); Code: 00: Accessibility Summaryを用いる
-+ [Accessibility Summary Authoring Guidelines for EPUB Publications [Draft Community Group Report]](https://www.w3.org/standards/types#reports)に詳細な説明がある
++ [Accessibility Summary Authoring Guidelines for EPUB Publications [Draft Community Group Report]](https://htmlpreview.github.io/?https://github.com/w3c/publ-a11y/blob/main/drafts/schema-a11y-summary/index.html)に詳細な説明がある
 
 # ルビの読み上げ
 
