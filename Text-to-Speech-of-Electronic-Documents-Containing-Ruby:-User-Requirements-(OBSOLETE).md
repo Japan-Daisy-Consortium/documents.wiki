@@ -1,3 +1,5 @@
+Maintenance of this document migrated to W3C.
+
 # 1. Introduction
 
 We are concerned about issues around the text-to-speech of HTML documents and EPUB publications containing ruby.  Although typographical characteristics of ruby are covered by JLreq (W3C Note) and Simple Ruby (W3C Note), text-to-speech issues have not been widely recognized. This document focuses on user requirements, while a companion document (now in Japanese only) focuses on implementation issues.
